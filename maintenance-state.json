@@ -2,30 +2,30 @@
   "schema_version": 1,
   "products": {
     "chrome": {
-      "version": "158.0.8127.89",
+      "version": "158.0.8127.108",
       "profile_id": "chrome/158/windows",
-      "spec_sha256": "97f7de77b85f500334ea38886649ff0f2e6c2de5b89211d2e2280c9f94b5b18f",
-      "source_commit": "7d105953ef6a49dee5eb18c7cba50e2ddb67712f",
+      "spec_sha256": "dd0052b5ce8bb285e815e41f008818f1e8a6a28478f09dbd8e1269be6bb76cd4",
+      "source_commit": "6646651fe9cca1dd129414273311cadb5a834411",
       "verified_fields": [
         "http.headers.navigation.en-US",
         "http2.initial_frames.cold",
         "tls.static_client_hello.cold.chromium"
       ],
       "scope": "Windows x64 en-US headed-minimized; cold H1/H2 navigation",
-      "run_url": "https://github.com/FastTLS/imitate/actions/runs/45394010630"
+      "run_url": "https://github.com/FastTLS/imitate/actions/runs/47003610396"
     },
     "firefox": {
-      "version": "161.0",
+      "version": "161.0.1",
       "profile_id": "firefox/161/windows",
-      "spec_sha256": "d1b2665377288c51f7b2f2c0cf9e3f4ce326e8a701406b123d0e70d17deb1355",
-      "source_commit": "ae7087f32449fb369d6dec8cda3172d2c8c742ec",
+      "spec_sha256": "28c8d781657ee3953546b1ce955dbcf7b4cb1a38de7cd2dbdab786827595e8be",
+      "source_commit": "6646651fe9cca1dd129414273311cadb5a834411",
       "verified_fields": [
         "http.headers.navigation.zh-CN",
         "http2.initial_frames.cold",
         "tls.static_client_hello.cold"
       ],
       "scope": "Firefox stable; Windows x64 zh-CN; headless cold navigation",
-      "run_url": "https://github.com/FastTLS/imitate/actions/runs/45603127093"
+      "run_url": "https://github.com/FastTLS/imitate/actions/runs/47003610396"
     },
     "edge": {
       "version": "158.0.4370.45",
