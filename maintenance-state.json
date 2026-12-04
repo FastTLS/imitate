@@ -28,17 +28,17 @@
       "run_url": "https://github.com/FastTLS/imitate/actions/runs/47003610396"
     },
     "edge": {
-      "version": "158.0.4370.45",
+      "version": "158.0.4370.61",
       "profile_id": "edge/158/windows",
-      "spec_sha256": "52df64cc01d393ebeb30786c3987f26f12d02e6eccb573f87074b1c1978bf6fb",
-      "source_commit": "5a56bddb4b9e0f7fe1ba264932d69ae6801cd2d8",
+      "spec_sha256": "e96da4c51be62fb514914f43fade606185cde3bdac5feb0cedd9be10c654c462",
+      "source_commit": "4ed0493ead6465c80b77ba26a0207f16ccad6a24",
       "verified_fields": [
         "http.headers.navigation.en-US",
         "http2.initial_frames.cold",
         "tls.static_client_hello.cold.chromium"
       ],
       "scope": "Windows x64 en-US headed-offscreen-software; cold H1/H2 navigation",
-      "run_url": "https://github.com/FastTLS/imitate/actions/runs/45805472005"
+      "run_url": "https://github.com/FastTLS/imitate/actions/runs/47257235305"
     }
   }
 }
