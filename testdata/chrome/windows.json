@@ -6248,6 +6248,2089 @@
         "whole_profile_match": true,
         "online_offline_pairs": 3
       }
+    },
+    {
+      "browser": "chrome",
+      "version": "159.0.8154.59",
+      "platform": "windows-x64",
+      "locale": "en-US",
+      "mode": "headed-minimized",
+      "build": {
+        "browser": "chrome",
+        "version": "159.0.8154.59",
+        "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+        "archive_sha256": "c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a",
+        "checksum_source": null,
+        "size": 177098752,
+        "etag": "\"73fd3a3\"",
+        "ranges": true,
+        "distribution": "enterprise-stable",
+        "integrity": "Official HTTPS MSI; pinned HTTP size/ETag; valid installer and executable Authenticode; locally recorded SHA256, not a vendor checksum.",
+        "source": "https://versionhistory.googleapis.com/v1/chrome/platforms/win64/channels/stable/versions/all/releases?filter=endtime=none",
+        "manifest_sha256": "7f3019b9482c09d2c2cdf4539c33d7cc59fe704f5f72b0293157dc8fa1b5fa9d",
+        "platform": "windows-x64",
+        "locale": "en-US",
+        "sandbox_read_access": null,
+        "archive": "D:\\a\\imitate\\imitate\\browser-update\\downloads\\build\\browser.msi",
+        "executable_sha256": "7f26a37051ac798bbe82b870f1eb7743634ae79902c635f30235c96451b203d4",
+        "publisher": {
+          "product_version": "159.0.8154.59",
+          "status": "Valid",
+          "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
+          "subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US"
+        },
+        "installer_publisher": {
+          "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
+          "product_version": null,
+          "subject": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+          "status": "Valid"
+        }
+      },
+      "cases": {
+        "tls12-h1": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                "GREASE",
+                4865,
+                4866,
+                4867,
+                49195,
+                49199,
+                49196,
+                49200,
+                52393,
+                52392,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29,
+                    23,
+                    24
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    "GREASE",
+                    2308,
+                    2309,
+                    2310,
+                    1027,
+                    2052,
+                    1025,
+                    1283,
+                    2053,
+                    1281,
+                    2054,
+                    1537
+                  ]
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 17613,
+                  "value": "0003026832"
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 27,
+                  "value": "020002"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    "GREASE",
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29
+                  ]
+                },
+                {
+                  "id": 51764,
+                  "value": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": "Host",
+                "value": "<authority>"
+              },
+              {
+                "name": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "name": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+              },
+              {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "name": "Upgrade-Insecure-Requests",
+                "value": "1"
+              },
+              {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+              },
+              {
+                "name": "Accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+              },
+              {
+                "name": "Sec-Fetch-Site",
+                "value": "none"
+              },
+              {
+                "name": "Sec-Fetch-Mode",
+                "value": "navigate"
+              },
+              {
+                "name": "Sec-Fetch-User",
+                "value": "?1"
+              },
+              {
+                "name": "Sec-Fetch-Dest",
+                "value": "document"
+              },
+              {
+                "name": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              }
+            ],
+            "http2": []
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              19018,
+              4865,
+              4866,
+              4867,
+              49195,
+              49199,
+              49196,
+              49200,
+              52393,
+              52392,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 51914,
+                "payload_hex": ""
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 17613,
+                "payload_hex": "0003026832"
+              },
+              {
+                "id": 27,
+                "payload_hex": "020002"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "00000100016a0020d40243da1c3e58be0f9ab0464a95c06a5361f2c28c8b1691d654ea3ea04dd95800d0eeac6e31f6116bd5c0801a322704e1ab7bd9bae14a8700d144a8bab429b6691bec47cf8a1d3f8c7bafaf3980940dc55dcb9222867dbf3a199d83dfffec1dfef4d0ba2f78c1f58ae6c7c18f19bb308458296b6b1a5289978575a5b36317ca8f86bdd37a3efdc898dbe90cb8563556bda9887b31a85adc7a5049cf9f48b9af0d5fdb59ceeca32b5595d998bf1262f198eaa9ed8b3fb61d0a1945ceed6d84f755ead2ccb3a74f9a49aa2918f947601d0868cb9d55e64b943195d703d6620b29a61e463fd7da8acd0f311164d0383aed3c14"
+              },
+              {
+                "id": 13,
+                "payload_hex": "00186a6a09040905090604030804040105030805050108060601"
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 51764,
+                "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 43,
+                "payload_hex": "069a9a03040303"
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a5a5a11ec001d00170018"
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  23130,
+                  4588,
+                  29
+                ]
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 56026,
+                "payload_hex": "00"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture12",
+              "sequence": 3,
+              "connection_id": "conn-2",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:39.6766807Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  19018,
+                  4865,
+                  4866,
+                  4867,
+                  49195,
+                  49199,
+                  49196,
+                  49200,
+                  52393,
+                  52392,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 51914,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 17613,
+                    "payload_hex": "0003026832"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "020002"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "00000100016a0020d40243da1c3e58be0f9ab0464a95c06a5361f2c28c8b1691d654ea3ea04dd95800d0eeac6e31f6116bd5c0801a322704e1ab7bd9bae14a8700d144a8bab429b6691bec47cf8a1d3f8c7bafaf3980940dc55dcb9222867dbf3a199d83dfffec1dfef4d0ba2f78c1f58ae6c7c18f19bb308458296b6b1a5289978575a5b36317ca8f86bdd37a3efdc898dbe90cb8563556bda9887b31a85adc7a5049cf9f48b9af0d5fdb59ceeca32b5595d998bf1262f198eaa9ed8b3fb61d0a1945ceed6d84f755ead2ccb3a74f9a49aa2918f947601d0868cb9d55e64b943195d703d6620b29a61e463fd7da8acd0f311164d0383aed3c14"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "00186a6a09040905090604030804040105030805050108060601"
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 51764,
+                    "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "069a9a03040303"
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a5a5a11ec001d00170018"
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      23130,
+                      4588,
+                      29
+                    ]
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 56026,
+                    "payload_hex": "00"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture12",
+              "sequence": 5,
+              "connection_id": "conn-2",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:39.8407145Z",
+              "data": {
+                "alpn": "http/1.1",
+                "cipher_suite": 49195,
+                "resumed": false,
+                "version": 771
+              }
+            },
+            {
+              "run_id": "capture12",
+              "sequence": 6,
+              "connection_id": "conn-2",
+              "type": "http1.headers",
+              "time": "2026-12-09T14:53:39.8412316Z",
+              "data": {
+                "request_line": "GET /inspect?sample=chrome-159.0.8154.59-tls12-h1-0 HTTP/1.1",
+                "headers": [
+                  {
+                    "name": "Host",
+                    "value": "localhost:62477"
+                  },
+                  {
+                    "name": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "Upgrade-Insecure-Requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "User-Agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+                  },
+                  {
+                    "name": "Accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "Sec-Fetch-Site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "Sec-Fetch-Mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "Sec-Fetch-User",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "Sec-Fetch-Dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "Accept-Encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "Accept-Language",
+                    "value": "en-US,en;q=0.9"
+                  }
+                ],
+                "scope": "first-request-per-connection"
+              }
+            }
+          ],
+          "ja3_samples": [
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,35-65281-17613-27-65037-13-23-5-0-18-51764-45-43-10-51-11-16,4588-29-23-24,0",
+              "md5": "f554726cc09ea0ac5a3d4eb84ac1ec06"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,17613-0-5-51-27-51764-43-23-35-18-65037-11-13-65281-10-16-45,4588-29-23-24,0",
+              "md5": "19dd2d5d95da9756c777858e8e722fdb"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,17613-51-65037-18-35-23-5-65281-27-10-13-45-51764-16-43-11-0,4588-29-23-24,0",
+              "md5": "27d9b29e0145e5fb729d7a3f81b8fa99"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,51-51764-65281-16-5-17613-43-11-13-35-23-27-0-10-65037-45-18,4588-29-23-24,0",
+              "md5": "e1ba03ee36d639c17257a8158f036315"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-27-35-65037-18-0-13-43-51-51764-17613-5-45-11-10-16-23,4588-29-23-24,0",
+              "md5": "b9967dd5457b4bf78342f61b7cf2825d"
+            }
+          ],
+          "extension_orders": [
+            [
+              "GREASE",
+              35,
+              65281,
+              17613,
+              27,
+              65037,
+              13,
+              23,
+              5,
+              0,
+              18,
+              51764,
+              45,
+              43,
+              10,
+              51,
+              11,
+              16,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              17613,
+              0,
+              5,
+              51,
+              27,
+              51764,
+              43,
+              23,
+              35,
+              18,
+              65037,
+              11,
+              13,
+              65281,
+              10,
+              16,
+              45,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              17613,
+              51,
+              65037,
+              18,
+              35,
+              23,
+              5,
+              65281,
+              27,
+              10,
+              13,
+              45,
+              51764,
+              16,
+              43,
+              11,
+              0,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              51,
+              51764,
+              65281,
+              16,
+              5,
+              17613,
+              43,
+              11,
+              13,
+              35,
+              23,
+              27,
+              0,
+              10,
+              65037,
+              45,
+              18,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              65281,
+              27,
+              35,
+              65037,
+              18,
+              0,
+              13,
+              43,
+              51,
+              51764,
+              17613,
+              5,
+              45,
+              11,
+              10,
+              16,
+              23,
+              "GREASE"
+            ]
+          ],
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:37.921Z",
+              "sha256": "ff9fcd1a5a76dac5fc55beb44554da8f6a3dead31f2e6e064dca4b49ccf98515"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:40.124Z",
+              "sha256": "db58526a3573b49d4aabdf06014a732abf07130d8f7d5028b26be2de08836c93"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:41.221Z",
+              "sha256": "b58a183490e6054b0162c38af48e109f9a9e64863947515bedbc07f767f80606"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:42.325Z",
+              "sha256": "44a228a536fda794fce7d6eb7b42ed61b39c6d3cfafd5def80ee745f6f75b6df"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:43.316Z",
+              "sha256": "b2e0daf161ca9f20cd3bad4b9b65778ff76e698db6537bbb747dbe23bdbb7a75"
+            }
+          ]
+        },
+        "tls13-h1": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                "GREASE",
+                4865,
+                4866,
+                4867,
+                49195,
+                49199,
+                49196,
+                49200,
+                52393,
+                52392,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29,
+                    23,
+                    24
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    "GREASE",
+                    2308,
+                    2309,
+                    2310,
+                    1027,
+                    2052,
+                    1025,
+                    1283,
+                    2053,
+                    1281,
+                    2054,
+                    1537
+                  ]
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 17613,
+                  "value": "0003026832"
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 27,
+                  "value": "020002"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    "GREASE",
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29
+                  ]
+                },
+                {
+                  "id": 51764,
+                  "value": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": "Host",
+                "value": "<authority>"
+              },
+              {
+                "name": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "name": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+              },
+              {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "name": "Upgrade-Insecure-Requests",
+                "value": "1"
+              },
+              {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+              },
+              {
+                "name": "Accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+              },
+              {
+                "name": "Sec-Fetch-Site",
+                "value": "none"
+              },
+              {
+                "name": "Sec-Fetch-Mode",
+                "value": "navigate"
+              },
+              {
+                "name": "Sec-Fetch-User",
+                "value": "?1"
+              },
+              {
+                "name": "Sec-Fetch-Dest",
+                "value": "document"
+              },
+              {
+                "name": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              }
+            ],
+            "http2": []
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              39578,
+              4865,
+              4866,
+              4867,
+              49195,
+              49199,
+              49196,
+              49200,
+              52393,
+              52392,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 27242,
+                "payload_hex": ""
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 51764,
+                "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+              },
+              {
+                "id": 13,
+                "payload_hex": "0018dada09040905090604030804040105030805050108060601"
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a0a0a11ec001d00170018"
+              },
+              {
+                "id": 17613,
+                "payload_hex": "0003026832"
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  2570,
+                  4588,
+                  29
+                ]
+              },
+              {
+                "id": 43,
+                "payload_hex": "062a2a03040303"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "0000010001170020cd58a62d3adbd4254e97de3c3272901c6de30511e769ac38d61f81c7cb08726a00f096bd2c7729dcd912b91425ecb9a4a089a126aff123557295cd50f206cfaffa3c581730d018fc588106b95473e0ee334fc97c37d53eb25c0be3dc58f847d2e69555f4ccdf98d4c622823325374b96ad4df2b96ad932a01a373398d1653b039ea956a81d48422591893c17af2e429a510a1d3576f5b4d4eb162323879c6e68668e893c0c5ae5432f0f2a7ba73869283a3840fd1a1e76dafcdc453423420d34efd8d582ea20c81943d2b4448aebfe45d561ad34ecb437a53b7768eb4fd414a1d6db017bc72320865cca12a0283325fe7fb8de358ec22d48b0633f3502f4c8457b20526886308166d936312e5d0e4754c29b"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 27,
+                "payload_hex": "020002"
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 31354,
+                "payload_hex": "00"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture13",
+              "sequence": 5,
+              "connection_id": "conn-4",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:45.0062119Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  39578,
+                  4865,
+                  4866,
+                  4867,
+                  49195,
+                  49199,
+                  49196,
+                  49200,
+                  52393,
+                  52392,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 27242,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 51764,
+                    "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "0018dada09040905090604030804040105030805050108060601"
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a0a0a11ec001d00170018"
+                  },
+                  {
+                    "id": 17613,
+                    "payload_hex": "0003026832"
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      2570,
+                      4588,
+                      29
+                    ]
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "062a2a03040303"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "0000010001170020cd58a62d3adbd4254e97de3c3272901c6de30511e769ac38d61f81c7cb08726a00f096bd2c7729dcd912b91425ecb9a4a089a126aff123557295cd50f206cfaffa3c581730d018fc588106b95473e0ee334fc97c37d53eb25c0be3dc58f847d2e69555f4ccdf98d4c622823325374b96ad4df2b96ad932a01a373398d1653b039ea956a81d48422591893c17af2e429a510a1d3576f5b4d4eb162323879c6e68668e893c0c5ae5432f0f2a7ba73869283a3840fd1a1e76dafcdc453423420d34efd8d582ea20c81943d2b4448aebfe45d561ad34ecb437a53b7768eb4fd414a1d6db017bc72320865cca12a0283325fe7fb8de358ec22d48b0633f3502f4c8457b20526886308166d936312e5d0e4754c29b"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "020002"
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 31354,
+                    "payload_hex": "00"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 6,
+              "connection_id": "conn-4",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:45.007601Z",
+              "data": {
+                "alpn": "http/1.1",
+                "cipher_suite": 4865,
+                "resumed": false,
+                "version": 772
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 7,
+              "connection_id": "conn-4",
+              "type": "http1.headers",
+              "time": "2026-12-09T14:53:45.007601Z",
+              "data": {
+                "request_line": "GET /inspect?sample=chrome-159.0.8154.59-tls13-h1-0 HTTP/1.1",
+                "headers": [
+                  {
+                    "name": "Host",
+                    "value": "localhost:62482"
+                  },
+                  {
+                    "name": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "Upgrade-Insecure-Requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "User-Agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+                  },
+                  {
+                    "name": "Accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "Sec-Fetch-Site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "Sec-Fetch-Mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "Sec-Fetch-User",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "Sec-Fetch-Dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "Accept-Encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "Accept-Language",
+                    "value": "en-US,en;q=0.9"
+                  }
+                ],
+                "scope": "first-request-per-connection"
+              }
+            }
+          ],
+          "ja3_samples": [
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,23-51764-13-10-17613-11-0-5-18-65281-16-51-43-65037-45-27-35,4588-29-23-24,0",
+              "md5": "e874591427bebcb5d3356d4a90d3c877"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-13-23-43-65037-10-17613-51-18-16-35-0-45-51764-27-11-5,4588-29-23-24,0",
+              "md5": "72793a40fdb5b00843545ada36406ec4"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,45-65281-18-0-10-43-23-27-17613-65037-13-11-5-35-16-51764-51,4588-29-23-24,0",
+              "md5": "f1c1fa81165d708830aaf35eed8546f8"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,11-27-51-65037-13-10-5-23-43-65281-0-35-16-18-17613-51764-45,4588-29-23-24,0",
+              "md5": "ab8870a27bf11bd11e86af4c686fea83"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,43-0-18-5-45-35-23-13-17613-10-51764-65037-16-65281-11-51-27,4588-29-23-24,0",
+              "md5": "b9914a0c31bc6d34f999d610556dfba8"
+            }
+          ],
+          "extension_orders": [
+            [
+              "GREASE",
+              23,
+              51764,
+              13,
+              10,
+              17613,
+              11,
+              0,
+              5,
+              18,
+              65281,
+              16,
+              51,
+              43,
+              65037,
+              45,
+              27,
+              35,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              65281,
+              13,
+              23,
+              43,
+              65037,
+              10,
+              17613,
+              51,
+              18,
+              16,
+              35,
+              0,
+              45,
+              51764,
+              27,
+              11,
+              5,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              45,
+              65281,
+              18,
+              0,
+              10,
+              43,
+              23,
+              27,
+              17613,
+              65037,
+              13,
+              11,
+              5,
+              35,
+              16,
+              51764,
+              51,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              11,
+              27,
+              51,
+              65037,
+              13,
+              10,
+              5,
+              23,
+              43,
+              65281,
+              0,
+              35,
+              16,
+              18,
+              17613,
+              51764,
+              45,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              43,
+              0,
+              18,
+              5,
+              45,
+              35,
+              23,
+              13,
+              17613,
+              10,
+              51764,
+              65037,
+              16,
+              65281,
+              11,
+              51,
+              27,
+              "GREASE"
+            ]
+          ],
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:44.257Z",
+              "sha256": "b6d8455ab599fc48f26ca62d586df8480fb4dcf2bf20b0aba86313f5bd410628"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:45.287Z",
+              "sha256": "90e46c099032bb690030839f3d9111b41cef1cce248689a9ccd40008b38726bb"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:46.294Z",
+              "sha256": "6ddc5538ad3d6d28f4dd2c8435f528e33fe603fa9c7a8ae53b5335ad63448bd3"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:47.276Z",
+              "sha256": "595bfa71aa1dbb633130fb29262231e8870f84ad7da0f3495897c740cb8f1810"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:48.301Z",
+              "sha256": "bee3077f15e56bdfc75a04a75b2fdce9988f76bd5979305c816653efd59c15c1"
+            }
+          ]
+        },
+        "tls13-h2": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                "GREASE",
+                4865,
+                4866,
+                4867,
+                49195,
+                49199,
+                49196,
+                49200,
+                52393,
+                52392,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29,
+                    23,
+                    24
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    "GREASE",
+                    2308,
+                    2309,
+                    2310,
+                    1027,
+                    2052,
+                    1025,
+                    1283,
+                    2053,
+                    1281,
+                    2054,
+                    1537
+                  ]
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 17613,
+                  "value": "0003026832"
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 27,
+                  "value": "020002"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    "GREASE",
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    "GREASE",
+                    4588,
+                    29
+                  ]
+                },
+                {
+                  "id": 51764,
+                  "value": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                },
+                {
+                  "id": "GREASE",
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": ":method",
+                "value": "GET"
+              },
+              {
+                "name": ":authority",
+                "value": "<authority>"
+              },
+              {
+                "name": ":scheme",
+                "value": "https"
+              },
+              {
+                "name": ":path",
+                "value": "<path>"
+              },
+              {
+                "name": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+              },
+              {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "name": "upgrade-insecure-requests",
+                "value": "1"
+              },
+              {
+                "name": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+              },
+              {
+                "name": "accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+              },
+              {
+                "name": "sec-fetch-site",
+                "value": "none"
+              },
+              {
+                "name": "sec-fetch-mode",
+                "value": "navigate"
+              },
+              {
+                "name": "sec-fetch-user",
+                "value": "?1"
+              },
+              {
+                "name": "sec-fetch-dest",
+                "value": "document"
+              },
+              {
+                "name": "accept-encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "accept-language",
+                "value": "en-US,en;q=0.9"
+              },
+              {
+                "name": "priority",
+                "value": "u=0, i"
+              }
+            ],
+            "http2": [
+              {
+                "type": "http2.settings",
+                "data": [
+                  {
+                    "id": 1,
+                    "value": 65536
+                  },
+                  {
+                    "id": 2,
+                    "value": 0
+                  },
+                  {
+                    "id": 4,
+                    "value": 6291456
+                  },
+                  {
+                    "id": 6,
+                    "value": 262144
+                  }
+                ]
+              },
+              {
+                "type": "http2.window_update",
+                "data": {
+                  "increment": 15663105,
+                  "stream_id": 0
+                }
+              },
+              {
+                "type": "http2.header_priority",
+                "data": {
+                  "dependency": 0,
+                  "exclusive": true,
+                  "stream_id": 1,
+                  "weight": 256
+                }
+              }
+            ],
+            "http2_stream_id": 1
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              43690,
+              4865,
+              4866,
+              4867,
+              49195,
+              49199,
+              49196,
+              49200,
+              52393,
+              52392,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 19018,
+                "payload_hex": ""
+              },
+              {
+                "id": 43,
+                "payload_hex": "060a0a03040303"
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 27,
+                "payload_hex": "020002"
+              },
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a7a7a11ec001d00170018"
+              },
+              {
+                "id": 51764,
+                "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  31354,
+                  4588,
+                  29
+                ]
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "00000100012100200aac222665f423b6529d835bfb12a8e713d9c93437812aef88151dae9063931f00b0167d8d2c79671fa4a544b67f59b5d47469c7109cb002b7bddb34d300af4f2cd5f15003a353ad43d77ae5f76549af0a576ead147ddd9ce357cc5b9c9a7a3685b7e2a98aa945172899ae688d894138481613a2cca6aedc24c2e1afb46e32c5a5eaf998b73756a8b07b8537ee48a910452a80b1c7eec0d0088900a3bf1e1a0fad26ea3d986bfd409927c7a42dd7cdef25fced3b036ec259d33e2428f4f46a143f07051b63f2b7d144b474421ae642e21aa9"
+              },
+              {
+                "id": 13,
+                "payload_hex": "00184a4a09040905090604030804040105030805050108060601"
+              },
+              {
+                "id": 17613,
+                "payload_hex": "0003026832"
+              },
+              {
+                "id": 27242,
+                "payload_hex": "00"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture13",
+              "sequence": 31,
+              "connection_id": "conn-14",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:49.9878747Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  43690,
+                  4865,
+                  4866,
+                  4867,
+                  49195,
+                  49199,
+                  49196,
+                  49200,
+                  52393,
+                  52392,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 19018,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "060a0a03040303"
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "020002"
+                  },
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a7a7a11ec001d00170018"
+                  },
+                  {
+                    "id": 51764,
+                    "payload_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      31354,
+                      4588,
+                      29
+                    ]
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "00000100012100200aac222665f423b6529d835bfb12a8e713d9c93437812aef88151dae9063931f00b0167d8d2c79671fa4a544b67f59b5d47469c7109cb002b7bddb34d300af4f2cd5f15003a353ad43d77ae5f76549af0a576ead147ddd9ce357cc5b9c9a7a3685b7e2a98aa945172899ae688d894138481613a2cca6aedc24c2e1afb46e32c5a5eaf998b73756a8b07b8537ee48a910452a80b1c7eec0d0088900a3bf1e1a0fad26ea3d986bfd409927c7a42dd7cdef25fced3b036ec259d33e2428f4f46a143f07051b63f2b7d144b474421ae642e21aa9"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "00184a4a09040905090604030804040105030805050108060601"
+                  },
+                  {
+                    "id": 17613,
+                    "payload_hex": "0003026832"
+                  },
+                  {
+                    "id": 27242,
+                    "payload_hex": "00"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 32,
+              "connection_id": "conn-14",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:49.9914188Z",
+              "data": {
+                "alpn": "h2",
+                "cipher_suite": 4865,
+                "resumed": false,
+                "version": 772
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 33,
+              "connection_id": "conn-14",
+              "type": "http2.settings",
+              "time": "2026-12-09T14:53:49.9914188Z",
+              "data": [
+                {
+                  "id": 1,
+                  "value": 65536
+                },
+                {
+                  "id": 2,
+                  "value": 0
+                },
+                {
+                  "id": 4,
+                  "value": 6291456
+                },
+                {
+                  "id": 6,
+                  "value": 262144
+                }
+              ]
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 34,
+              "connection_id": "conn-14",
+              "type": "http2.window_update",
+              "time": "2026-12-09T14:53:49.9914188Z",
+              "data": {
+                "increment": 15663105,
+                "stream_id": 0
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 35,
+              "connection_id": "conn-14",
+              "type": "http2.header_priority",
+              "time": "2026-12-09T14:53:49.9914188Z",
+              "data": {
+                "dependency": 0,
+                "exclusive": true,
+                "stream_id": 1,
+                "weight": 256
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 36,
+              "connection_id": "conn-14",
+              "type": "http2.headers",
+              "time": "2026-12-09T14:53:49.9919813Z",
+              "data": {
+                "headers": [
+                  {
+                    "name": ":method",
+                    "value": "GET"
+                  },
+                  {
+                    "name": ":authority",
+                    "value": "localhost:62484"
+                  },
+                  {
+                    "name": ":scheme",
+                    "value": "https"
+                  },
+                  {
+                    "name": ":path",
+                    "value": "/inspect?sample=chrome-159.0.8154.59-tls13-h2-0"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "upgrade-insecure-requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "user-agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+                  },
+                  {
+                    "name": "accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "sec-fetch-site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "sec-fetch-mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "sec-fetch-user",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "sec-fetch-dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "accept-encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "accept-language",
+                    "value": "en-US,en;q=0.9"
+                  },
+                  {
+                    "name": "priority",
+                    "value": "u=0, i"
+                  }
+                ],
+                "scope": "first-request-per-connection",
+                "stream_id": 1
+              }
+            }
+          ],
+          "ja3_samples": [
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,43-5-45-27-0-65281-23-35-16-18-10-51764-51-11-65037-13-17613,4588-29-23-24,0",
+              "md5": "4621a6d6e37dd9b52d98206e24ee44b8"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,43-45-16-18-65037-65281-51-27-10-51764-11-5-17613-0-23-13-35,4588-29-23-24,0",
+              "md5": "ea2d8f2f2e82f54b5ecc8d0a527f1971"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,16-27-45-5-35-51-0-65281-65037-10-13-17613-11-43-51764-18-23,4588-29-23-24,0",
+              "md5": "8b8f245fcea375426ec99128701c5d95"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,11-0-27-17613-5-35-18-13-16-10-45-65281-43-23-51-65037-51764,4588-29-23-24,0",
+              "md5": "05b78596a97d5806efa0f281967d644d"
+            },
+            {
+              "text": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-5-16-23-43-65281-0-17613-51764-13-10-35-65037-27-51-45-11,4588-29-23-24,0",
+              "md5": "7e68d061a6b00e39f49795bc86918723"
+            }
+          ],
+          "extension_orders": [
+            [
+              "GREASE",
+              43,
+              5,
+              45,
+              27,
+              0,
+              65281,
+              23,
+              35,
+              16,
+              18,
+              10,
+              51764,
+              51,
+              11,
+              65037,
+              13,
+              17613,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              43,
+              45,
+              16,
+              18,
+              65037,
+              65281,
+              51,
+              27,
+              10,
+              51764,
+              11,
+              5,
+              17613,
+              0,
+              23,
+              13,
+              35,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              16,
+              27,
+              45,
+              5,
+              35,
+              51,
+              0,
+              65281,
+              65037,
+              10,
+              13,
+              17613,
+              11,
+              43,
+              51764,
+              18,
+              23,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              11,
+              0,
+              27,
+              17613,
+              5,
+              35,
+              18,
+              13,
+              16,
+              10,
+              45,
+              65281,
+              43,
+              23,
+              51,
+              65037,
+              51764,
+              "GREASE"
+            ],
+            [
+              "GREASE",
+              18,
+              5,
+              16,
+              23,
+              43,
+              65281,
+              0,
+              17613,
+              51764,
+              13,
+              10,
+              35,
+              65037,
+              27,
+              51,
+              45,
+              11,
+              "GREASE"
+            ]
+          ],
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:49.296Z",
+              "sha256": "1ccdc36ce5aa44a103fc56815bc6041a59c8a1f7f0beb80abef36387d851e9f3"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:50.276Z",
+              "sha256": "1e63e4dc6d111696158328dedf6c879b65480803b7dce1339e0105b3940d3b3a"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:51.389Z",
+              "sha256": "e444fb69f9e42592fc63e307ac497e5f4bc9ec5c0f5dce7f96dc1afa9e9ffcf9"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:52.359Z",
+              "sha256": "d05e61f0af9b6adc1e9cccdd8df0e6113bd94fcd9d65b2b2770d25bb2f97811b"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:53.652Z",
+              "sha256": "8018211c5702959f3c299b59bd417622bc17abd2983e89fc098a6332e5f19557"
+            }
+          ]
+        }
+      },
+      "runtime_replay": {
+        "tls_and_headers_match": true,
+        "whole_profile_match": true,
+        "online_offline_pairs": 3
+      }
     }
   ]
 }

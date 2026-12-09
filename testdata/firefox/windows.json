@@ -30259,6 +30259,1587 @@
         "whole_profile_match": true,
         "online_offline_pairs": 3
       }
+    },
+    {
+      "version": "162.0",
+      "platform": "windows-x64",
+      "locale": "zh-CN",
+      "mode": "headless",
+      "build": {
+        "version": "162.0",
+        "url": "https://archive.mozilla.org/pub/firefox/releases/162.0/win64/zh-CN/Firefox%20Setup%20162.0.exe",
+        "sha512": "adcd2ee28c138fbb399727d40786fe918afbd897ea220467b8af6562fe43dd23ceedba2780a31244d95bcd7c3d3e88739d650e55a7de57863efe8f60dcd7b43e",
+        "executable_sha256": "7cf631d274c527803da28e5f4838515e39373fa05a7ce715b8ecf96a766f25ac",
+        "checksum_source": "https://archive.mozilla.org/pub/firefox/releases/162.0/SHA512SUMS"
+      },
+      "cases": {
+        "tls12-h1": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                4865,
+                4867,
+                4866,
+                49195,
+                49199,
+                52393,
+                52392,
+                49196,
+                49200,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    4588,
+                    29,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 34,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    515
+                  ]
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    4588,
+                    29,
+                    23
+                  ]
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    2052,
+                    2053,
+                    2054,
+                    1025,
+                    1281,
+                    1537,
+                    515,
+                    513
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 28,
+                  "value": "4001"
+                },
+                {
+                  "id": 27,
+                  "value": "06000100020003"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": "Host",
+                "value": "<authority>"
+              },
+              {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+              },
+              {
+                "name": "Accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+              },
+              {
+                "name": "Accept-Language",
+                "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+              },
+              {
+                "name": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "name": "Upgrade-Insecure-Requests",
+                "value": "1"
+              },
+              {
+                "name": "Sec-Fetch-Dest",
+                "value": "document"
+              },
+              {
+                "name": "Sec-Fetch-Mode",
+                "value": "navigate"
+              },
+              {
+                "name": "Sec-Fetch-Site",
+                "value": "none"
+              },
+              {
+                "name": "Sec-Fetch-User",
+                "value": "?1"
+              },
+              {
+                "name": "Priority",
+                "value": "u=0, i"
+              }
+            ],
+            "http2": []
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              4865,
+              4867,
+              4866,
+              49195,
+              49199,
+              52393,
+              52392,
+              49196,
+              49200,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a11ec001d001700180019"
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 34,
+                "payload_hex": "00080403050306030203"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  4588,
+                  29,
+                  23
+                ]
+              },
+              {
+                "id": 43,
+                "payload_hex": "0403040303"
+              },
+              {
+                "id": 13,
+                "payload_hex": "001604030503060308040805080604010501060102030201"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 28,
+                "payload_hex": "4001"
+              },
+              {
+                "id": 27,
+                "payload_hex": "06000100020003"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "00000100016000209a1605f8c0f069b9d3585aa7e4b918de63ce1a42778774182ceada50543e975400f00cd35ec2050df2a52b042736becfea8d8d62d7ecf42a0fbc0ea0cbd537f5515786baf1ed83db9176d3c466cc9a875334b03a2f7af6c07e540c7da7ff4e545609cdfdf6d6e35e2a9a597153836d2683f1bdd8ab17f68c224ab710cc72da10bcff3a8e2a644bc1de0a657028a4a8ea73921cb7c3c7c5895b4366df3213653f183c58d25ad5eb84fa45474dd317a8e2453fcb8ca9ce7f17e9c21f94911184471c24db6071981400f7d179ba2cf147f03d3eb4ccc93a128177de274882544bd75492f9e57d3f2f3077e9851e703c36cf845e4df281ef5cd5f379840f46c3eb8e3b1104137390f59ed3e314f408b94186f1d8"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture12",
+              "sequence": 1,
+              "connection_id": "conn-1",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:02.2718601Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  4865,
+                  4867,
+                  4866,
+                  49195,
+                  49199,
+                  52393,
+                  52392,
+                  49196,
+                  49200,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a11ec001d001700180019"
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 34,
+                    "payload_hex": "00080403050306030203"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      4588,
+                      29,
+                      23
+                    ]
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "0403040303"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "001604030503060308040805080604010501060102030201"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 28,
+                    "payload_hex": "4001"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "06000100020003"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "00000100016000209a1605f8c0f069b9d3585aa7e4b918de63ce1a42778774182ceada50543e975400f00cd35ec2050df2a52b042736becfea8d8d62d7ecf42a0fbc0ea0cbd537f5515786baf1ed83db9176d3c466cc9a875334b03a2f7af6c07e540c7da7ff4e545609cdfdf6d6e35e2a9a597153836d2683f1bdd8ab17f68c224ab710cc72da10bcff3a8e2a644bc1de0a657028a4a8ea73921cb7c3c7c5895b4366df3213653f183c58d25ad5eb84fa45474dd317a8e2453fcb8ca9ce7f17e9c21f94911184471c24db6071981400f7d179ba2cf147f03d3eb4ccc93a128177de274882544bd75492f9e57d3f2f3077e9851e703c36cf845e4df281ef5cd5f379840f46c3eb8e3b1104137390f59ed3e314f408b94186f1d8"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture12",
+              "sequence": 2,
+              "connection_id": "conn-1",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:02.3108345Z",
+              "data": {
+                "alpn": "http/1.1",
+                "cipher_suite": 49195,
+                "resumed": false,
+                "version": 771
+              }
+            },
+            {
+              "run_id": "capture12",
+              "sequence": 3,
+              "connection_id": "conn-1",
+              "type": "http1.headers",
+              "time": "2026-12-09T14:53:02.3128476Z",
+              "data": {
+                "request_line": "GET /inspect?sample=firefox-162.0-tls12-h1-0 HTTP/1.1",
+                "headers": [
+                  {
+                    "name": "Host",
+                    "value": "localhost:53748"
+                  },
+                  {
+                    "name": "User-Agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+                  },
+                  {
+                    "name": "Accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+                  },
+                  {
+                    "name": "Accept-Language",
+                    "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+                  },
+                  {
+                    "name": "Accept-Encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "name": "Upgrade-Insecure-Requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "Sec-Fetch-Dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "Sec-Fetch-Mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "Sec-Fetch-Site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "Sec-Fetch-User",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "Priority",
+                    "value": "u=0, i"
+                  }
+                ],
+                "scope": "first-request-per-connection"
+              }
+            }
+          ],
+          "ja3": {
+            "text": "771,4865-4867-4866-49195-49199-52393-52392-49196-49200-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-34-18-51-43-13-45-28-27-65037,4588-29-23-24-25,0",
+            "md5": "9d42e90b0225e779f03141ddcd699df2"
+          },
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:00.514Z",
+              "sha256": "714f44455c9d46389fd2ea3112a224c9a8c35e24824e3bc6824242480ef3821e"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:02.936Z",
+              "sha256": "cf4dd734afe7c9826f3783d3173fc6619ffca8b464ad3bdd893620551f49f3ef"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:04.962Z",
+              "sha256": "3cd67f6aa7bbe5f12b812e5dafcc4968976750c5ccae322f0f635d52564d8a21"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:06.717Z",
+              "sha256": "d8dd412f6965150abc4ecdf3652bb68febdd28bba837d01e05749e4644f2ade9"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:08.596Z",
+              "sha256": "53851dd84c4211665b88e085f86c07148e5aec26ab7398636556fe5d8f0c5797"
+            }
+          ]
+        },
+        "tls13-h1": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                4865,
+                4867,
+                4866,
+                49195,
+                49199,
+                52393,
+                52392,
+                49196,
+                49200,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    4588,
+                    29,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 34,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    515
+                  ]
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    4588,
+                    29,
+                    23
+                  ]
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    2052,
+                    2053,
+                    2054,
+                    1025,
+                    1281,
+                    1537,
+                    515,
+                    513
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 28,
+                  "value": "4001"
+                },
+                {
+                  "id": 27,
+                  "value": "06000100020003"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": "Host",
+                "value": "<authority>"
+              },
+              {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+              },
+              {
+                "name": "Accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+              },
+              {
+                "name": "Accept-Language",
+                "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+              },
+              {
+                "name": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "name": "Upgrade-Insecure-Requests",
+                "value": "1"
+              },
+              {
+                "name": "Sec-Fetch-Dest",
+                "value": "document"
+              },
+              {
+                "name": "Sec-Fetch-Mode",
+                "value": "navigate"
+              },
+              {
+                "name": "Sec-Fetch-Site",
+                "value": "none"
+              },
+              {
+                "name": "Sec-Fetch-User",
+                "value": "?1"
+              },
+              {
+                "name": "Priority",
+                "value": "u=0, i"
+              }
+            ],
+            "http2": []
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              4865,
+              4867,
+              4866,
+              49195,
+              49199,
+              52393,
+              52392,
+              49196,
+              49200,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a11ec001d001700180019"
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 34,
+                "payload_hex": "00080403050306030203"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  4588,
+                  29,
+                  23
+                ]
+              },
+              {
+                "id": 43,
+                "payload_hex": "0403040303"
+              },
+              {
+                "id": 13,
+                "payload_hex": "001604030503060308040805080604010501060102030201"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 28,
+                "payload_hex": "4001"
+              },
+              {
+                "id": 27,
+                "payload_hex": "06000100020003"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "00000100035300207e910b0e187279e229e6fb3c6f0d5c7313a27c7f5b26dd4a7be935133a9d085400f019033956df4cb0f68b8c654e6fb2456691405ebe127789a9f690bcb3adef70912a621fcc125e3e1795a7f8968ce25e7265fd1616735841a5192bac88e7d41cee7f4379588b46855c62c07e25a279a3b1717770a6fce77c64e85e986b3be10e9275ae80f7ff10f58b827a426d4b9a211cd1ea6a9da653cd8db8c11f20e08c445e55f9878705116cf57e5b7dd93b40f665a33c95860828b97f0429e76cd7dd750a3afb57f0cf2ae9510c8640e6991ed8361d12173449a19d284ed811e7e529d13ef99deda65c817bbb93619851e828740bfdba795104ab860a690d69f5cc57454e059899c32d4c1f2fbe8db2159c3564aa"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture13",
+              "sequence": 1,
+              "connection_id": "conn-1",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:11.8169703Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  4865,
+                  4867,
+                  4866,
+                  49195,
+                  49199,
+                  52393,
+                  52392,
+                  49196,
+                  49200,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a11ec001d001700180019"
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 34,
+                    "payload_hex": "00080403050306030203"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      4588,
+                      29,
+                      23
+                    ]
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "0403040303"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "001604030503060308040805080604010501060102030201"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 28,
+                    "payload_hex": "4001"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "06000100020003"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "00000100035300207e910b0e187279e229e6fb3c6f0d5c7313a27c7f5b26dd4a7be935133a9d085400f019033956df4cb0f68b8c654e6fb2456691405ebe127789a9f690bcb3adef70912a621fcc125e3e1795a7f8968ce25e7265fd1616735841a5192bac88e7d41cee7f4379588b46855c62c07e25a279a3b1717770a6fce77c64e85e986b3be10e9275ae80f7ff10f58b827a426d4b9a211cd1ea6a9da653cd8db8c11f20e08c445e55f9878705116cf57e5b7dd93b40f665a33c95860828b97f0429e76cd7dd750a3afb57f0cf2ae9510c8640e6991ed8361d12173449a19d284ed811e7e529d13ef99deda65c817bbb93619851e828740bfdba795104ab860a690d69f5cc57454e059899c32d4c1f2fbe8db2159c3564aa"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 2,
+              "connection_id": "conn-1",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:11.8203728Z",
+              "data": {
+                "alpn": "http/1.1",
+                "cipher_suite": 4865,
+                "resumed": false,
+                "version": 772
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 3,
+              "connection_id": "conn-1",
+              "type": "http1.headers",
+              "time": "2026-12-09T14:53:11.8203728Z",
+              "data": {
+                "request_line": "GET /inspect?sample=firefox-162.0-tls13-h1-0 HTTP/1.1",
+                "headers": [
+                  {
+                    "name": "Host",
+                    "value": "localhost:53752"
+                  },
+                  {
+                    "name": "User-Agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+                  },
+                  {
+                    "name": "Accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+                  },
+                  {
+                    "name": "Accept-Language",
+                    "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+                  },
+                  {
+                    "name": "Accept-Encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "name": "Upgrade-Insecure-Requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "Sec-Fetch-Dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "Sec-Fetch-Mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "Sec-Fetch-Site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "Sec-Fetch-User",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "Priority",
+                    "value": "u=0, i"
+                  }
+                ],
+                "scope": "first-request-per-connection"
+              }
+            }
+          ],
+          "ja3": {
+            "text": "771,4865-4867-4866-49195-49199-52393-52392-49196-49200-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-34-18-51-43-13-45-28-27-65037,4588-29-23-24-25,0",
+            "md5": "9d42e90b0225e779f03141ddcd699df2"
+          },
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:10.220Z",
+              "sha256": "9abfeafb80dce1d066c807a3ef9f81a195cba33b2db4a85dc8bd84b66cfaf14c"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:12.063Z",
+              "sha256": "e1782164b2a70dfc85c6a8d55d5a4270ac1a963bffc31fb2af7a3a2412491fe9"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:13.733Z",
+              "sha256": "fec4b4beb256cc87c56e31914b3c7cc0f2cb7856154a494590c2b56d51b25f5a"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:15.373Z",
+              "sha256": "f202a429bb4c97ba9cf5ba6503daeaf2c61277a90e8d445b579aece82a1d517a"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:17.094Z",
+              "sha256": "469897a863931ae911d8f9699e72fcddf42f5b50c1b2fdf7e89e5c9311bb27df"
+            }
+          ]
+        },
+        "tls13-h2": {
+          "normalized": {
+            "tls": {
+              "record_version": 769,
+              "legacy_version": 771,
+              "cipher_suites": [
+                4865,
+                4867,
+                4866,
+                49195,
+                49199,
+                52393,
+                52392,
+                49196,
+                49200,
+                49171,
+                49172,
+                156,
+                157,
+                47,
+                53
+              ],
+              "extensions": [
+                {
+                  "id": 0,
+                  "value": "000c0000096c6f63616c686f7374"
+                },
+                {
+                  "id": 23,
+                  "value": ""
+                },
+                {
+                  "id": 65281,
+                  "value": "00"
+                },
+                {
+                  "id": 10,
+                  "value": [
+                    4588,
+                    29,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "id": 11,
+                  "value": "0100"
+                },
+                {
+                  "id": 35,
+                  "value": ""
+                },
+                {
+                  "id": 16,
+                  "value": "000c02683208687474702f312e31"
+                },
+                {
+                  "id": 5,
+                  "value": "0100000000"
+                },
+                {
+                  "id": 34,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    515
+                  ]
+                },
+                {
+                  "id": 18,
+                  "value": ""
+                },
+                {
+                  "id": 51,
+                  "value": [
+                    4588,
+                    29,
+                    23
+                  ]
+                },
+                {
+                  "id": 43,
+                  "value": [
+                    772,
+                    771
+                  ]
+                },
+                {
+                  "id": 13,
+                  "value": [
+                    1027,
+                    1283,
+                    1539,
+                    2052,
+                    2053,
+                    2054,
+                    1025,
+                    1281,
+                    1537,
+                    515,
+                    513
+                  ]
+                },
+                {
+                  "id": 45,
+                  "value": "0101"
+                },
+                {
+                  "id": 28,
+                  "value": "4001"
+                },
+                {
+                  "id": 27,
+                  "value": "06000100020003"
+                },
+                {
+                  "id": 65037,
+                  "value": "<randomized>"
+                }
+              ]
+            },
+            "headers": [
+              {
+                "name": ":method",
+                "value": "GET"
+              },
+              {
+                "name": ":path",
+                "value": "<path>"
+              },
+              {
+                "name": ":authority",
+                "value": "<authority>"
+              },
+              {
+                "name": ":scheme",
+                "value": "https"
+              },
+              {
+                "name": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+              },
+              {
+                "name": "accept",
+                "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+              },
+              {
+                "name": "accept-language",
+                "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+              },
+              {
+                "name": "accept-encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "name": "upgrade-insecure-requests",
+                "value": "1"
+              },
+              {
+                "name": "sec-fetch-dest",
+                "value": "document"
+              },
+              {
+                "name": "sec-fetch-mode",
+                "value": "navigate"
+              },
+              {
+                "name": "sec-fetch-site",
+                "value": "none"
+              },
+              {
+                "name": "sec-fetch-user",
+                "value": "?1"
+              },
+              {
+                "name": "priority",
+                "value": "u=0, i"
+              },
+              {
+                "name": "te",
+                "value": "trailers"
+              }
+            ],
+            "http2": [
+              {
+                "type": "http2.settings",
+                "data": [
+                  {
+                    "id": 1,
+                    "value": 65536
+                  },
+                  {
+                    "id": 2,
+                    "value": 0
+                  },
+                  {
+                    "id": 4,
+                    "value": 131072
+                  },
+                  {
+                    "id": 5,
+                    "value": 16384
+                  }
+                ]
+              },
+              {
+                "type": "http2.window_update",
+                "data": {
+                  "increment": 12517377,
+                  "stream_id": 0
+                }
+              },
+              {
+                "type": "http2.header_priority",
+                "data": {
+                  "dependency": 0,
+                  "exclusive": false,
+                  "stream_id": 3,
+                  "weight": 42
+                }
+              },
+              {
+                "type": "http2.window_update",
+                "data": {
+                  "increment": 12451840,
+                  "stream_id": 3
+                }
+              }
+            ],
+            "http2_stream_id": 3
+          },
+          "hello": {
+            "record_version": 769,
+            "legacy_version": 771,
+            "cipher_suites": [
+              4865,
+              4867,
+              4866,
+              49195,
+              49199,
+              52393,
+              52392,
+              49196,
+              49200,
+              49171,
+              49172,
+              156,
+              157,
+              47,
+              53
+            ],
+            "extensions": [
+              {
+                "id": 0,
+                "payload_hex": "000c0000096c6f63616c686f7374"
+              },
+              {
+                "id": 23,
+                "payload_hex": ""
+              },
+              {
+                "id": 65281,
+                "payload_hex": "00"
+              },
+              {
+                "id": 10,
+                "payload_hex": "000a11ec001d001700180019"
+              },
+              {
+                "id": 11,
+                "payload_hex": "0100"
+              },
+              {
+                "id": 35,
+                "payload_hex": ""
+              },
+              {
+                "id": 16,
+                "payload_hex": "000c02683208687474702f312e31"
+              },
+              {
+                "id": 5,
+                "payload_hex": "0100000000"
+              },
+              {
+                "id": 34,
+                "payload_hex": "00080403050306030203"
+              },
+              {
+                "id": 18,
+                "payload_hex": ""
+              },
+              {
+                "id": 51,
+                "payload_hex": "",
+                "key_share_groups": [
+                  4588,
+                  29,
+                  23
+                ]
+              },
+              {
+                "id": 43,
+                "payload_hex": "0403040303"
+              },
+              {
+                "id": 13,
+                "payload_hex": "001604030503060308040805080604010501060102030201"
+              },
+              {
+                "id": 45,
+                "payload_hex": "0101"
+              },
+              {
+                "id": 28,
+                "payload_hex": "4001"
+              },
+              {
+                "id": 27,
+                "payload_hex": "06000100020003"
+              },
+              {
+                "id": 65037,
+                "payload_hex": "0000010001a3002077a0f9b1c5990ae1ee33ab4e936ff0171376f580b4307c4be9e12f20beccbbe100f00ea9704cfbe9fc5721e0e163f998e0612cfd638d8af39983b1429359ff9902f9dc7057b8fec9306f64279ac899e870bba9db4836e60876010168b7c66ecfb2c969e545de4e55364d6034f8cbe77563d0dd7da8749d5fe085856712d932eb2f702b1ef83b42b1c54ab65a88f2b0c951b54da846812ce38a65e11681d162981d0db082c8a82f557cca8492eeb6d42f5974687a26bf042a9258500caed533194b6e4efe51caecb9c6b38de4de18c7c3905ea193d15845f20445d388f99a578167d90c74ef55f0d24cdafe2964c8413dde5373f8c4a1a08f43b4cfe0812b263b3e42aef8d284bc82d15e88a419ccb489a556"
+              }
+            ]
+          },
+          "raw_events": [
+            {
+              "run_id": "capture13",
+              "sequence": 16,
+              "connection_id": "conn-6",
+              "type": "tls.client_hello",
+              "time": "2026-12-09T14:53:20.6086752Z",
+              "data": {
+                "record_version": 769,
+                "legacy_version": 771,
+                "cipher_suites": [
+                  4865,
+                  4867,
+                  4866,
+                  49195,
+                  49199,
+                  52393,
+                  52392,
+                  49196,
+                  49200,
+                  49171,
+                  49172,
+                  156,
+                  157,
+                  47,
+                  53
+                ],
+                "extensions": [
+                  {
+                    "id": 0,
+                    "payload_hex": "000c0000096c6f63616c686f7374"
+                  },
+                  {
+                    "id": 23,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 65281,
+                    "payload_hex": "00"
+                  },
+                  {
+                    "id": 10,
+                    "payload_hex": "000a11ec001d001700180019"
+                  },
+                  {
+                    "id": 11,
+                    "payload_hex": "0100"
+                  },
+                  {
+                    "id": 35,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 16,
+                    "payload_hex": "000c02683208687474702f312e31"
+                  },
+                  {
+                    "id": 5,
+                    "payload_hex": "0100000000"
+                  },
+                  {
+                    "id": 34,
+                    "payload_hex": "00080403050306030203"
+                  },
+                  {
+                    "id": 18,
+                    "payload_hex": ""
+                  },
+                  {
+                    "id": 51,
+                    "payload_hex": "",
+                    "key_share_groups": [
+                      4588,
+                      29,
+                      23
+                    ]
+                  },
+                  {
+                    "id": 43,
+                    "payload_hex": "0403040303"
+                  },
+                  {
+                    "id": 13,
+                    "payload_hex": "001604030503060308040805080604010501060102030201"
+                  },
+                  {
+                    "id": 45,
+                    "payload_hex": "0101"
+                  },
+                  {
+                    "id": 28,
+                    "payload_hex": "4001"
+                  },
+                  {
+                    "id": 27,
+                    "payload_hex": "06000100020003"
+                  },
+                  {
+                    "id": 65037,
+                    "payload_hex": "0000010001a3002077a0f9b1c5990ae1ee33ab4e936ff0171376f580b4307c4be9e12f20beccbbe100f00ea9704cfbe9fc5721e0e163f998e0612cfd638d8af39983b1429359ff9902f9dc7057b8fec9306f64279ac899e870bba9db4836e60876010168b7c66ecfb2c969e545de4e55364d6034f8cbe77563d0dd7da8749d5fe085856712d932eb2f702b1ef83b42b1c54ab65a88f2b0c951b54da846812ce38a65e11681d162981d0db082c8a82f557cca8492eeb6d42f5974687a26bf042a9258500caed533194b6e4efe51caecb9c6b38de4de18c7c3905ea193d15845f20445d388f99a578167d90c74ef55f0d24cdafe2964c8413dde5373f8c4a1a08f43b4cfe0812b263b3e42aef8d284bc82d15e88a419ccb489a556"
+                  }
+                ]
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 17,
+              "connection_id": "conn-6",
+              "type": "tls.negotiated",
+              "time": "2026-12-09T14:53:20.6106863Z",
+              "data": {
+                "alpn": "h2",
+                "cipher_suite": 4865,
+                "resumed": false,
+                "version": 772
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 18,
+              "connection_id": "conn-6",
+              "type": "http2.settings",
+              "time": "2026-12-09T14:53:20.6106863Z",
+              "data": [
+                {
+                  "id": 1,
+                  "value": 65536
+                },
+                {
+                  "id": 2,
+                  "value": 0
+                },
+                {
+                  "id": 4,
+                  "value": 131072
+                },
+                {
+                  "id": 5,
+                  "value": 16384
+                }
+              ]
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 19,
+              "connection_id": "conn-6",
+              "type": "http2.window_update",
+              "time": "2026-12-09T14:53:20.611143Z",
+              "data": {
+                "increment": 12517377,
+                "stream_id": 0
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 20,
+              "connection_id": "conn-6",
+              "type": "http2.header_priority",
+              "time": "2026-12-09T14:53:20.611143Z",
+              "data": {
+                "dependency": 0,
+                "exclusive": false,
+                "stream_id": 3,
+                "weight": 42
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 21,
+              "connection_id": "conn-6",
+              "type": "http2.headers",
+              "time": "2026-12-09T14:53:20.611143Z",
+              "data": {
+                "headers": [
+                  {
+                    "name": ":method",
+                    "value": "GET"
+                  },
+                  {
+                    "name": ":path",
+                    "value": "/inspect?sample=firefox-162.0-tls13-h2-0"
+                  },
+                  {
+                    "name": ":authority",
+                    "value": "localhost:53754"
+                  },
+                  {
+                    "name": ":scheme",
+                    "value": "https"
+                  },
+                  {
+                    "name": "user-agent",
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+                  },
+                  {
+                    "name": "accept",
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+                  },
+                  {
+                    "name": "accept-language",
+                    "value": "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+                  },
+                  {
+                    "name": "accept-encoding",
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "upgrade-insecure-requests",
+                    "value": "1"
+                  },
+                  {
+                    "name": "sec-fetch-dest",
+                    "value": "document"
+                  },
+                  {
+                    "name": "sec-fetch-mode",
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "sec-fetch-site",
+                    "value": "none"
+                  },
+                  {
+                    "name": "sec-fetch-user",
+                    "value": "?1"
+                  },
+                  {
+                    "name": "priority",
+                    "value": "u=0, i"
+                  },
+                  {
+                    "name": "te",
+                    "value": "trailers"
+                  }
+                ],
+                "scope": "first-request-per-connection",
+                "stream_id": 3
+              }
+            },
+            {
+              "run_id": "capture13",
+              "sequence": 22,
+              "connection_id": "conn-6",
+              "type": "http2.window_update",
+              "time": "2026-12-09T14:53:20.611143Z",
+              "data": {
+                "increment": 12451840,
+                "stream_id": 3
+              }
+            }
+          ],
+          "ja3": {
+            "text": "771,4865-4867-4866-49195-49199-52393-52392-49196-49200-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-34-18-51-43-13-45-28-27-65037,4588-29-23-24-25,0",
+            "md5": "9d42e90b0225e779f03141ddcd699df2"
+          },
+          "samples": [
+            {
+              "captured_at": "2026-12-09T14:53:18.782Z",
+              "sha256": "a1e2b72315ef5286471826db5ca08b24896b6e5545ecec5beeaa21cb067ddf79"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:20.790Z",
+              "sha256": "1678e34cc36d29285de0658aac7fcf2c101dd8377943c6649f82c2709b667a31"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:22.489Z",
+              "sha256": "363ffdfb591fed98fbdb2f3aa7d5a513d76414e1524befff576f5a72e4f7b1b0"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:24.162Z",
+              "sha256": "6d25c050e2316f2511c3d72fb4d40631b2108172aca93876958c44793c482120"
+            },
+            {
+              "captured_at": "2026-12-09T14:53:25.866Z",
+              "sha256": "16ff1b47f447a323971192fea134f83dc5809672163a011a82da9322fe54564a"
+            }
+          ]
+        }
+      },
+      "runtime_replay": {
+        "tls_and_headers_match": true,
+        "whole_profile_match": true,
+        "online_offline_pairs": 3
+      }
     }
   ]
 }

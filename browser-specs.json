@@ -10540,19 +10540,11 @@
             "id": "0x0a0a"
           },
           {
-            "id": "0xff01"
-          },
-          {
-            "id": "0x000b",
-            "point_formats": "AA=="
-          },
-          {
-            "id": "0x0000"
-          },
-          {
-            "id": "0x44cd",
-            "alpn": [
-              "h2"
+            "id": "0x002b",
+            "versions": [
+              "0x0a0a",
+              "0x0304",
+              "0x0303"
             ]
           },
           {
@@ -10563,11 +10555,22 @@
             "psk_modes": "AQ=="
           },
           {
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0002"
+            ]
+          },
+          {
+            "id": "0x0000"
+          },
+          {
+            "id": "0xff01"
+          },
+          {
             "id": "0x0017"
           },
           {
-            "id": "0xfe0d",
-            "strategy": "grease-ech"
+            "id": "0x0023"
           },
           {
             "id": "0x0010",
@@ -10577,23 +10580,7 @@
             ]
           },
           {
-            "id": "0x001b",
-            "compression_algorithms": [
-              "0x0002"
-            ]
-          },
-          {
-            "id": "0x000d",
-            "signature_algorithms": [
-              "0x0403",
-              "0x0804",
-              "0x0401",
-              "0x0503",
-              "0x0805",
-              "0x0501",
-              "0x0806",
-              "0x0601"
-            ]
+            "id": "0x0012"
           },
           {
             "id": "0x000a",
@@ -10606,10 +10593,8 @@
             ]
           },
           {
-            "id": "0x0012"
-          },
-          {
-            "id": "0x0023"
+            "id": "0xca34",
+            "raw_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
           },
           {
             "id": "0x0033",
@@ -10620,18 +10605,41 @@
             ]
           },
           {
-            "id": "0x002b",
-            "versions": [
+            "id": "0x000b",
+            "point_formats": "AA=="
+          },
+          {
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
+          },
+          {
+            "id": "0x000d",
+            "signature_algorithms": [
               "0x0a0a",
-              "0x0304",
-              "0x0303"
+              "0x0904",
+              "0x0905",
+              "0x0906",
+              "0x0403",
+              "0x0804",
+              "0x0401",
+              "0x0503",
+              "0x0805",
+              "0x0501",
+              "0x0806",
+              "0x0601"
+            ]
+          },
+          {
+            "id": "0x44cd",
+            "alpn": [
+              "h2"
             ]
           },
           {
             "id": "0x0a0a"
           }
         ],
-        "extension_order": "fixed",
+        "extension_order": "shuffle-chrome",
         "grease_policy": "per-connection",
         "session_policy": "disabled"
       },
@@ -10655,88 +10663,119 @@
           }
         ],
         "connection_flow": 15663105,
+        "priority_frames": [],
         "header_priority": {
-          "stream_id": 0,
           "dependency": 0,
-          "weight": 256,
-          "exclusive": true
-        },
-        "priority_frames": null
+          "exclusive": true,
+          "stream_id": 0,
+          "weight": 256
+        }
       },
       "headers": {
         "defaults": [
           {
-            "name": "Accept",
-            "values": [
-              "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
-            ]
-          },
-          {
-            "name": "Sec-Ch-Ua",
+            "name": "sec-ch-ua",
             "values": [
               "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
             ]
           },
           {
-            "name": "Sec-Ch-Ua-Mobile",
+            "name": "sec-ch-ua-mobile",
             "values": [
               "?0"
             ]
           },
           {
-            "name": "Sec-Ch-Ua-Platform",
+            "name": "sec-ch-ua-platform",
             "values": [
               "\"Windows\""
             ]
           },
           {
-            "name": "Sec-Fetch-Dest",
+            "name": "upgrade-insecure-requests",
             "values": [
-              "document"
+              "1"
             ]
           },
           {
-            "name": "Sec-Fetch-Mode",
+            "name": "accept",
             "values": [
-              "navigate"
+              "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
             ]
           },
           {
-            "name": "Sec-Fetch-Site",
+            "name": "sec-fetch-site",
             "values": [
               "none"
             ]
           },
           {
-            "name": "Sec-Fetch-User",
+            "name": "sec-fetch-mode",
+            "values": [
+              "navigate"
+            ]
+          },
+          {
+            "name": "sec-fetch-user",
             "values": [
               "?1"
             ]
           },
           {
-            "name": "Upgrade-Insecure-Requests",
+            "name": "sec-fetch-dest",
             "values": [
-              "1"
+              "document"
+            ]
+          },
+          {
+            "name": "accept-encoding",
+            "values": [
+              "gzip, deflate, br, zstd"
+            ]
+          },
+          {
+            "name": "accept-language",
+            "values": [
+              "en-US,en;q=0.9"
             ]
           }
         ],
-        "order": [
-          "pragma",
-          "host",
-          "connection",
-          "cache-control",
-          "device-memory",
-          "viewport-width",
-          "rtt",
-          "downlink",
-          "ect",
+        "http1_defaults": [
+          {
+            "name": "connection",
+            "values": [
+              "keep-alive"
+            ]
+          }
+        ],
+        "http2_defaults": [
+          {
+            "name": "priority",
+            "values": [
+              "u=0, i"
+            ]
+          }
+        ],
+        "http1_order": [
+          "Host",
+          "Connection",
           "sec-ch-ua",
           "sec-ch-ua-mobile",
-          "sec-ch-ua-full-version",
-          "sec-ch-ua-arch",
           "sec-ch-ua-platform",
-          "sec-ch-ua-platform-version",
-          "sec-ch-ua-model",
+          "Upgrade-Insecure-Requests",
+          "User-Agent",
+          "Accept",
+          "Sec-Fetch-Site",
+          "Sec-Fetch-Mode",
+          "Sec-Fetch-User",
+          "Sec-Fetch-Dest",
+          "Accept-Encoding",
+          "Accept-Language"
+        ],
+        "order": [
+          "sec-ch-ua",
+          "sec-ch-ua-mobile",
+          "sec-ch-ua-platform",
           "upgrade-insecure-requests",
           "user-agent",
           "accept",
@@ -10744,10 +10783,8 @@
           "sec-fetch-mode",
           "sec-fetch-user",
           "sec-fetch-dest",
-          "referer",
           "accept-encoding",
           "accept-language",
-          "cookie",
           "priority"
         ],
         "pseudo_order": [
@@ -10767,13 +10804,68 @@
           "http1",
           "http2"
         ],
-        "required_features": null,
-        "advertised_only": [],
+        "required_features": [
+          "tls.ordered.v1",
+          "http1.ordered.v1",
+          "http2.ordered.v1",
+          "http.headers.protocol.v1",
+          "tls.shuffle-chrome.v1",
+          "tls.signature-advertised.v1"
+        ],
+        "advertised_only": [
+          "0x0904",
+          "0x0905",
+          "0x0906"
+        ],
         "limitations": [
-          "Materialized from historical recipe; no new live-browser verification. Cold connections only; no fabricated PSK identities."
+          "Windows x64 en-US headed-minimized cold navigation only; other modes, contexts and platforms unverified.",
+          "Extension membership/parameters verified separately from randomized order; no distributional shuffle, resumption, ECH or ephemeral-key equivalence claim.",
+          "H2 initial frames are compared for one cold request; broader flow-control and whole-browser equivalence remain unverified.",
+          "ML-DSA signature schemes are advertised only; the backend cannot verify ML-DSA CertificateVerify.",
+          "trust_anchors 0xca34 is a byte-exact static advertisement only; backend trust-anchor negotiation, certificate path selection and retry behavior are unverified."
         ]
       },
-      "evidence": null
+      "evidence": [
+        {
+          "source": "testdata/chrome/windows.json#159.0.8154.59-tls12-h1",
+          "captured_at": "2026-12-09T14:53:37.921Z",
+          "product_version": "159.0.8154.59",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls12-h1",
+          "sample_sha256": "ff9fcd1a5a76dac5fc55beb44554da8f6a3dead31f2e6e064dca4b49ccf98515"
+        },
+        {
+          "source": "testdata/chrome/windows.json#159.0.8154.59-tls13-h1",
+          "captured_at": "2026-12-09T14:53:44.257Z",
+          "product_version": "159.0.8154.59",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h1",
+          "sample_sha256": "b6d8455ab599fc48f26ca62d586df8480fb4dcf2bf20b0aba86313f5bd410628"
+        },
+        {
+          "source": "testdata/chrome/windows.json#159.0.8154.59-tls13-h2",
+          "captured_at": "2026-12-09T14:53:49.296Z",
+          "product_version": "159.0.8154.59",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h2",
+          "sample_sha256": "1ccdc36ce5aa44a103fc56815bc6041a59c8a1f7f0beb80abef36387d851e9f3"
+        }
+      ]
     },
     "headers": {},
     "match": {
@@ -10790,18 +10882,22 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-      "baseline_id": "Chrome150",
+      "baseline_id": "chrome-159.0.8154.59",
       "method": "compatible",
-      "verified_fields": [],
+      "verified_fields": [
+        "tls.static_client_hello.cold.chromium",
+        "http.headers.navigation.en-US",
+        "http2.initial_frames.cold"
+      ],
       "compatibility_notes": [
-        "legacy configuration source; no live-client fields verified",
-        "explicit identity projection using the recorded baseline; protocol equivalence is unverified",
-        "complete neutral Spec; historical evidence level retained; session resumption not configured"
+        "Windows x64 en-US headed-minimized cold navigation only; other modes, contexts and platforms unverified.",
+        "Extension membership/parameters verified separately from randomized order; no distributional shuffle, resumption, ECH or ephemeral-key equivalence claim.",
+        "H2 initial frames are compared for one cold request; broader flow-control and whole-browser equivalence remain unverified.",
+        "ML-DSA signature schemes are advertised only; the backend cannot verify ML-DSA CertificateVerify.",
+        "trust_anchors 0xca34 is a byte-exact static advertisement only; backend trust-anchor negotiation, certificate path selection and retry behavior are unverified."
       ],
       "source": {
-        "path": "imitate/chrome150.go",
-        "head": "acbba4e2df60a0dd4f9b4238eeaf51ee5d5baf2c",
-        "sha256_before_data_migration": "bd0d137e157d508df1b04ccbbecfbcb2822f96c856fdbc34bb331eff13dc9e59"
+        "path": "testdata/chrome/windows.json"
       }
     }
   },
@@ -46895,6 +46991,380 @@
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
       "baseline_id": "Firefox161.0.1",
+      "method": "compatible",
+      "verified_fields": [
+        "tls.static_client_hello.cold",
+        "http.headers.navigation.zh-CN",
+        "http2.initial_frames.cold"
+      ],
+      "compatibility_notes": [
+        "Windows x64 zh-CN headless navigation only; other platforms and headed/headless equivalence are unverified.",
+        "Cold connections only; resumption, opaque ECH bytes and ephemeral keys are not verified.",
+        "Initial H2 frames are projected from one cold request; broader flow-control, resumption and whole-browser equivalence remain unverified."
+      ],
+      "source": {
+        "path": "testdata/firefox/windows.json"
+      }
+    }
+  },
+  "firefox/162/windows": {
+    "spec": {
+      "schema_version": 1,
+      "id": "firefox/162/windows",
+      "metadata": {
+        "kind": "browser",
+        "family": "firefox",
+        "product": "firefox",
+        "product_version": "162",
+        "platform": "windows",
+        "device": "desktop",
+        "engine_version": "162"
+      },
+      "tls": {
+        "min_version": "0x0303",
+        "max_version": "0x0304",
+        "record_version": "0x0301",
+        "legacy_version": "0x0303",
+        "cipher_suites": [
+          "0x1301",
+          "0x1303",
+          "0x1302",
+          "0xc02b",
+          "0xc02f",
+          "0xcca9",
+          "0xcca8",
+          "0xc02c",
+          "0xc030",
+          "0xc013",
+          "0xc014",
+          "0x009c",
+          "0x009d",
+          "0x002f",
+          "0x0035"
+        ],
+        "extensions": [
+          {
+            "id": "0x0000"
+          },
+          {
+            "id": "0x0017"
+          },
+          {
+            "id": "0xff01"
+          },
+          {
+            "id": "0x000a",
+            "groups": [
+              "0x11ec",
+              "0x001d",
+              "0x0017",
+              "0x0018",
+              "0x0019"
+            ]
+          },
+          {
+            "id": "0x000b",
+            "point_formats": "AA=="
+          },
+          {
+            "id": "0x0023"
+          },
+          {
+            "id": "0x0010",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          {
+            "id": "0x0005"
+          },
+          {
+            "id": "0x0022",
+            "signature_algorithms": [
+              "0x0403",
+              "0x0503",
+              "0x0603",
+              "0x0203"
+            ]
+          },
+          {
+            "id": "0x0012"
+          },
+          {
+            "id": "0x0033",
+            "key_shares": [
+              "0x11ec",
+              "0x001d",
+              "0x0017"
+            ]
+          },
+          {
+            "id": "0x002b",
+            "versions": [
+              "0x0304",
+              "0x0303"
+            ]
+          },
+          {
+            "id": "0x000d",
+            "signature_algorithms": [
+              "0x0403",
+              "0x0503",
+              "0x0603",
+              "0x0804",
+              "0x0805",
+              "0x0806",
+              "0x0401",
+              "0x0501",
+              "0x0601",
+              "0x0203",
+              "0x0201"
+            ]
+          },
+          {
+            "id": "0x002d",
+            "psk_modes": "AQ=="
+          },
+          {
+            "id": "0x001c",
+            "raw_hex": "4001"
+          },
+          {
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0001",
+              "0x0002",
+              "0x0003"
+            ]
+          },
+          {
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
+          }
+        ],
+        "extension_order": "fixed",
+        "grease_policy": "per-connection",
+        "session_policy": "disabled"
+      },
+      "http2": {
+        "settings": [
+          {
+            "id": 1,
+            "value": 65536
+          },
+          {
+            "id": 2,
+            "value": 0
+          },
+          {
+            "id": 4,
+            "value": 131072
+          },
+          {
+            "id": 5,
+            "value": 16384
+          }
+        ],
+        "connection_flow": 12517377,
+        "priority_frames": [],
+        "first_stream_id": 3,
+        "stream_window_increment": 12451840,
+        "header_priority": {
+          "dependency": 0,
+          "exclusive": false,
+          "stream_id": 0,
+          "weight": 42
+        }
+      },
+      "headers": {
+        "defaults": [
+          {
+            "name": "accept",
+            "values": [
+              "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+            ]
+          },
+          {
+            "name": "accept-language",
+            "values": [
+              "zh-CN,zh;q=0.9,zh-TW;q=0.8,zh-HK;q=0.7,en-US;q=0.6,en;q=0.5"
+            ]
+          },
+          {
+            "name": "accept-encoding",
+            "values": [
+              "gzip, deflate, br, zstd"
+            ]
+          },
+          {
+            "name": "upgrade-insecure-requests",
+            "values": [
+              "1"
+            ]
+          },
+          {
+            "name": "sec-fetch-dest",
+            "values": [
+              "document"
+            ]
+          },
+          {
+            "name": "sec-fetch-mode",
+            "values": [
+              "navigate"
+            ]
+          },
+          {
+            "name": "sec-fetch-site",
+            "values": [
+              "none"
+            ]
+          },
+          {
+            "name": "sec-fetch-user",
+            "values": [
+              "?1"
+            ]
+          },
+          {
+            "name": "priority",
+            "values": [
+              "u=0, i"
+            ]
+          }
+        ],
+        "http1_defaults": [
+          {
+            "name": "connection",
+            "values": [
+              "keep-alive"
+            ]
+          }
+        ],
+        "http2_defaults": [
+          {
+            "name": "te",
+            "values": [
+              "trailers"
+            ]
+          }
+        ],
+        "http1_order": [
+          "Host",
+          "User-Agent",
+          "Accept",
+          "Accept-Language",
+          "Accept-Encoding",
+          "Connection",
+          "Upgrade-Insecure-Requests",
+          "Sec-Fetch-Dest",
+          "Sec-Fetch-Mode",
+          "Sec-Fetch-Site",
+          "Sec-Fetch-User",
+          "Priority"
+        ],
+        "order": [
+          "user-agent",
+          "accept",
+          "accept-language",
+          "accept-encoding",
+          "upgrade-insecure-requests",
+          "sec-fetch-dest",
+          "sec-fetch-mode",
+          "sec-fetch-site",
+          "sec-fetch-user",
+          "priority",
+          "te"
+        ],
+        "pseudo_order": [
+          ":method",
+          ":path",
+          ":authority",
+          ":scheme"
+        ],
+        "extra_order": "sorted"
+      },
+      "identity": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      },
+      "capabilities": {
+        "protocols": [
+          "tls",
+          "http1",
+          "http2"
+        ],
+        "required_features": [
+          "tls.ordered.v1",
+          "http1.ordered.v1",
+          "http2.ordered.v1",
+          "http.headers.protocol.v1",
+          "http2.stream.v1"
+        ],
+        "advertised_only": [],
+        "limitations": [
+          "Windows x64 zh-CN headless navigation only; other platforms and headed/headless equivalence are unverified.",
+          "Cold connections only; resumption, opaque ECH bytes and ephemeral keys are not verified.",
+          "Initial H2 frames are projected from one cold request; broader flow-control, resumption and whole-browser equivalence remain unverified."
+        ]
+      },
+      "evidence": [
+        {
+          "source": "testdata/firefox/windows.json#162.0-tls12-h1",
+          "captured_at": "2026-12-09T14:53:00.514Z",
+          "product_version": "162.0",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold",
+            "http.headers.navigation.zh-CN",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls12-h1",
+          "sample_sha256": "714f44455c9d46389fd2ea3112a224c9a8c35e24824e3bc6824242480ef3821e"
+        },
+        {
+          "source": "testdata/firefox/windows.json#162.0-tls13-h1",
+          "captured_at": "2026-12-09T14:53:10.220Z",
+          "product_version": "162.0",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold",
+            "http.headers.navigation.zh-CN",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h1",
+          "sample_sha256": "9abfeafb80dce1d066c807a3ef9f81a195cba33b2db4a85dc8bd84b66cfaf14c"
+        },
+        {
+          "source": "testdata/firefox/windows.json#162.0-tls13-h2",
+          "captured_at": "2026-12-09T14:53:18.782Z",
+          "product_version": "162.0",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold",
+            "http.headers.navigation.zh-CN",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h2",
+          "sample_sha256": "a1e2b72315ef5286471826db5ca08b24896b6e5545ecec5beeaa21cb067ddf79"
+        }
+      ]
+    },
+    "headers": {},
+    "match": {
+      "provider_id": "FastTLS/imitate",
+      "provider_version": "0.1.0-dev.20261023.8",
+      "data_revision": "recipes-20261023.3",
+      "contract_version": "1",
+      "profile_id": "firefox/162/windows",
+      "selector": "firefox/162/windows",
+      "kind": "browser",
+      "product": "firefox",
+      "product_version": "162",
+      "platform": "windows",
+      "device": "desktop",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+      "baseline_id": "Firefox162.0",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold",
