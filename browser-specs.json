@@ -32102,31 +32102,11 @@
             "id": "0xff01"
           },
           {
-            "id": "0x000b",
-            "point_formats": "AA=="
-          },
-          {
             "id": "0x0000"
           },
           {
-            "id": "0x44cd",
-            "alpn": [
-              "h2"
-            ]
-          },
-          {
-            "id": "0x0005"
-          },
-          {
-            "id": "0x002d",
-            "psk_modes": "AQ=="
-          },
-          {
-            "id": "0x0017"
-          },
-          {
-            "id": "0xfe0d",
-            "strategy": "grease-ech"
+            "id": "0x000b",
+            "point_formats": "AA=="
           },
           {
             "id": "0x0010",
@@ -32142,17 +32122,35 @@
             ]
           },
           {
-            "id": "0x000d",
-            "signature_algorithms": [
-              "0x0403",
-              "0x0804",
-              "0x0401",
-              "0x0503",
-              "0x0805",
-              "0x0501",
-              "0x0806",
-              "0x0601"
+            "id": "0x0033",
+            "key_shares": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d"
             ]
+          },
+          {
+            "id": "0x0023"
+          },
+          {
+            "id": "0x0012"
+          },
+          {
+            "id": "0x44cd",
+            "alpn": [
+              "h2"
+            ]
+          },
+          {
+            "id": "0x002b",
+            "versions": [
+              "0x0a0a",
+              "0x0304",
+              "0x0303"
+            ]
+          },
+          {
+            "id": "0x0005"
           },
           {
             "id": "0x000a",
@@ -32165,32 +32163,38 @@
             ]
           },
           {
-            "id": "0x0012"
-          },
-          {
-            "id": "0x0023"
-          },
-          {
-            "id": "0x0033",
-            "key_shares": [
+            "id": "0x000d",
+            "signature_algorithms": [
               "0x0a0a",
-              "0x11ec",
-              "0x001d"
+              "0x0904",
+              "0x0905",
+              "0x0906",
+              "0x0403",
+              "0x0804",
+              "0x0401",
+              "0x0503",
+              "0x0805",
+              "0x0501",
+              "0x0806",
+              "0x0601"
             ]
           },
           {
-            "id": "0x002b",
-            "versions": [
-              "0x0a0a",
-              "0x0304",
-              "0x0303"
-            ]
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
+          },
+          {
+            "id": "0x0017"
+          },
+          {
+            "id": "0x002d",
+            "psk_modes": "AQ=="
           },
           {
             "id": "0x0a0a"
           }
         ],
-        "extension_order": "fixed",
+        "extension_order": "shuffle-chrome",
         "grease_policy": "per-connection",
         "session_policy": "disabled"
       },
@@ -32214,88 +32218,119 @@
           }
         ],
         "connection_flow": 15663105,
+        "priority_frames": [],
         "header_priority": {
-          "stream_id": 0,
           "dependency": 0,
-          "weight": 256,
-          "exclusive": true
-        },
-        "priority_frames": null
+          "exclusive": true,
+          "stream_id": 0,
+          "weight": 256
+        }
       },
       "headers": {
         "defaults": [
           {
-            "name": "Accept",
-            "values": [
-              "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
-            ]
-          },
-          {
-            "name": "Sec-Ch-Ua",
+            "name": "sec-ch-ua",
             "values": [
               "\"Microsoft Edge\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
             ]
           },
           {
-            "name": "Sec-Ch-Ua-Mobile",
+            "name": "sec-ch-ua-mobile",
             "values": [
               "?0"
             ]
           },
           {
-            "name": "Sec-Ch-Ua-Platform",
+            "name": "sec-ch-ua-platform",
             "values": [
               "\"Windows\""
             ]
           },
           {
-            "name": "Sec-Fetch-Dest",
+            "name": "upgrade-insecure-requests",
             "values": [
-              "document"
+              "1"
             ]
           },
           {
-            "name": "Sec-Fetch-Mode",
+            "name": "accept",
             "values": [
-              "navigate"
+              "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
             ]
           },
           {
-            "name": "Sec-Fetch-Site",
+            "name": "sec-fetch-site",
             "values": [
               "none"
             ]
           },
           {
-            "name": "Sec-Fetch-User",
+            "name": "sec-fetch-mode",
+            "values": [
+              "navigate"
+            ]
+          },
+          {
+            "name": "sec-fetch-user",
             "values": [
               "?1"
             ]
           },
           {
-            "name": "Upgrade-Insecure-Requests",
+            "name": "sec-fetch-dest",
             "values": [
-              "1"
+              "document"
+            ]
+          },
+          {
+            "name": "accept-encoding",
+            "values": [
+              "gzip, deflate, br, zstd"
+            ]
+          },
+          {
+            "name": "accept-language",
+            "values": [
+              "en-US,en;q=0.9"
             ]
           }
         ],
-        "order": [
-          "pragma",
-          "host",
-          "connection",
-          "cache-control",
-          "device-memory",
-          "viewport-width",
-          "rtt",
-          "downlink",
-          "ect",
+        "http1_defaults": [
+          {
+            "name": "connection",
+            "values": [
+              "keep-alive"
+            ]
+          }
+        ],
+        "http2_defaults": [
+          {
+            "name": "priority",
+            "values": [
+              "u=0, i"
+            ]
+          }
+        ],
+        "http1_order": [
+          "Host",
+          "Connection",
           "sec-ch-ua",
           "sec-ch-ua-mobile",
-          "sec-ch-ua-full-version",
-          "sec-ch-ua-arch",
           "sec-ch-ua-platform",
-          "sec-ch-ua-platform-version",
-          "sec-ch-ua-model",
+          "Upgrade-Insecure-Requests",
+          "User-Agent",
+          "Accept",
+          "Sec-Fetch-Site",
+          "Sec-Fetch-Mode",
+          "Sec-Fetch-User",
+          "Sec-Fetch-Dest",
+          "Accept-Encoding",
+          "Accept-Language"
+        ],
+        "order": [
+          "sec-ch-ua",
+          "sec-ch-ua-mobile",
+          "sec-ch-ua-platform",
           "upgrade-insecure-requests",
           "user-agent",
           "accept",
@@ -32303,10 +32338,8 @@
           "sec-fetch-mode",
           "sec-fetch-user",
           "sec-fetch-dest",
-          "referer",
           "accept-encoding",
           "accept-language",
-          "cookie",
           "priority"
         ],
         "pseudo_order": [
@@ -32326,13 +32359,67 @@
           "http1",
           "http2"
         ],
-        "required_features": null,
-        "advertised_only": [],
+        "required_features": [
+          "tls.ordered.v1",
+          "http1.ordered.v1",
+          "http2.ordered.v1",
+          "http.headers.protocol.v1",
+          "tls.shuffle-chrome.v1",
+          "tls.signature-advertised.v1"
+        ],
+        "advertised_only": [
+          "0x0904",
+          "0x0905",
+          "0x0906"
+        ],
         "limitations": [
-          "Materialized from historical recipe; no new live-browser verification. Cold connections only; no fabricated PSK identities."
+          "Windows x64 en-US headed-offscreen-software cold navigation only; other modes, contexts and platforms unverified.",
+          "Extension membership/parameters verified separately from randomized order; no distributional shuffle, resumption, ECH or ephemeral-key equivalence claim.",
+          "H2 initial frames are compared for one cold request; broader flow-control and whole-browser equivalence remain unverified.",
+          "ML-DSA signature schemes are advertised only; the backend cannot verify ML-DSA CertificateVerify."
         ]
       },
-      "evidence": null
+      "evidence": [
+        {
+          "source": "testdata/edge/windows.json#159.0.4402.55-tls12-h1",
+          "captured_at": "2026-12-11T18:15:00.126Z",
+          "product_version": "159.0.4402.55",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls12-h1",
+          "sample_sha256": "f5763b18e29e8df9353c1eb761c486411cacd29d6b6f57485752b8dfa45163b0"
+        },
+        {
+          "source": "testdata/edge/windows.json#159.0.4402.55-tls13-h1",
+          "captured_at": "2026-12-11T18:15:07.565Z",
+          "product_version": "159.0.4402.55",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h1",
+          "sample_sha256": "d3d2d0f8cc3ac61c199c5b5a57e928419137cb5141f9c34300732046f5c9a8b1"
+        },
+        {
+          "source": "testdata/edge/windows.json#159.0.4402.55-tls13-h2",
+          "captured_at": "2026-12-11T18:15:15.343Z",
+          "product_version": "159.0.4402.55",
+          "platform": "windows",
+          "verified_fields": [
+            "tls.static_client_hello.cold.chromium",
+            "http.headers.navigation.en-US",
+            "http2.initial_frames.cold"
+          ],
+          "transport": "tls13-h2",
+          "sample_sha256": "e92b388f0e84ad7f5c66d56c640be9009250f911a373e847c6254d5f1e53b32f"
+        }
+      ]
     },
     "headers": {},
     "match": {
@@ -32349,18 +32436,21 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
-      "baseline_id": "Chrome150",
+      "baseline_id": "edge-159.0.4402.55",
       "method": "compatible",
-      "verified_fields": [],
+      "verified_fields": [
+        "tls.static_client_hello.cold.chromium",
+        "http.headers.navigation.en-US",
+        "http2.initial_frames.cold"
+      ],
       "compatibility_notes": [
-        "legacy configuration source; no live-client fields verified",
-        "explicit identity projection using the recorded baseline; protocol equivalence is unverified",
-        "complete neutral Spec; historical evidence level retained; session resumption not configured"
+        "Windows x64 en-US headed-offscreen-software cold navigation only; other modes, contexts and platforms unverified.",
+        "Extension membership/parameters verified separately from randomized order; no distributional shuffle, resumption, ECH or ephemeral-key equivalence claim.",
+        "H2 initial frames are compared for one cold request; broader flow-control and whole-browser equivalence remain unverified.",
+        "ML-DSA signature schemes are advertised only; the backend cannot verify ML-DSA CertificateVerify."
       ],
       "source": {
-        "path": "imitate/chrome150.go",
-        "head": "acbba4e2df60a0dd4f9b4238eeaf51ee5d5baf2c",
-        "sha256_before_data_migration": "bd0d137e157d508df1b04ccbbecfbcb2822f96c856fdbc34bb331eff13dc9e59"
+        "path": "testdata/edge/windows.json"
       }
     }
   },
