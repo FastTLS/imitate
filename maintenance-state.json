@@ -15,17 +15,17 @@
       "run_url": "https://github.com/FastTLS/imitate/actions/runs/48329065503"
     },
     "firefox": {
-      "version": "162.0",
+      "version": "162.0.1",
       "profile_id": "firefox/162/windows",
-      "spec_sha256": "be859cc2e64273807a7bd3f638758f9fecccc25af7fbb243f2a2f734b3ac47b7",
-      "source_commit": "cb1ed770bdee569af13c98c6bdb012caa71a6093",
+      "spec_sha256": "88cfa6e4eff48edadb75a5f01b681d354e4a7eaac011087efb421237ecec080f",
+      "source_commit": "1c64e90ef58cbdd3f1162105c221c1853951a9f8",
       "verified_fields": [
         "http.headers.navigation.zh-CN",
         "http2.initial_frames.cold",
         "tls.static_client_hello.cold"
       ],
       "scope": "Firefox stable; Windows x64 zh-CN; headless cold navigation",
-      "run_url": "https://github.com/FastTLS/imitate/actions/runs/48329065503"
+      "run_url": "https://github.com/FastTLS/imitate/actions/runs/49654271022"
     },
     "edge": {
       "version": "159.0.4402.55",

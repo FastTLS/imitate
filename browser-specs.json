@@ -47400,9 +47400,9 @@
       },
       "evidence": [
         {
-          "source": "testdata/firefox/windows.json#162.0-tls12-h1",
-          "captured_at": "2026-12-09T14:53:00.514Z",
-          "product_version": "162.0",
+          "source": "testdata/firefox/windows.json#162.0.1-tls12-h1",
+          "captured_at": "2026-12-15T21:42:10.342Z",
+          "product_version": "162.0.1",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold",
@@ -47410,12 +47410,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls12-h1",
-          "sample_sha256": "714f44455c9d46389fd2ea3112a224c9a8c35e24824e3bc6824242480ef3821e"
+          "sample_sha256": "720f3164d37cb9e64e57947f7c09b175f7ee1e64875ee75d0986c908fd432ee0"
         },
         {
-          "source": "testdata/firefox/windows.json#162.0-tls13-h1",
-          "captured_at": "2026-12-09T14:53:10.220Z",
-          "product_version": "162.0",
+          "source": "testdata/firefox/windows.json#162.0.1-tls13-h1",
+          "captured_at": "2026-12-15T21:42:23.629Z",
+          "product_version": "162.0.1",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold",
@@ -47423,12 +47423,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h1",
-          "sample_sha256": "9abfeafb80dce1d066c807a3ef9f81a195cba33b2db4a85dc8bd84b66cfaf14c"
+          "sample_sha256": "f858af4d6a0a445edc946286c9655a8c2be30e0ef63e61a9d211666fd0a763da"
         },
         {
-          "source": "testdata/firefox/windows.json#162.0-tls13-h2",
-          "captured_at": "2026-12-09T14:53:18.782Z",
-          "product_version": "162.0",
+          "source": "testdata/firefox/windows.json#162.0.1-tls13-h2",
+          "captured_at": "2026-12-15T21:42:32.570Z",
+          "product_version": "162.0.1",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold",
@@ -47436,7 +47436,7 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h2",
-          "sample_sha256": "a1e2b72315ef5286471826db5ca08b24896b6e5545ecec5beeaa21cb067ddf79"
+          "sample_sha256": "b90bc9744f8647e0f95a7b05c7e7d9eb5ff10ae6e4c50a894172bc5982ae65bc"
         }
       ]
     },
@@ -47454,7 +47454,7 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
-      "baseline_id": "Firefox162.0",
+      "baseline_id": "Firefox162.0.1",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold",
