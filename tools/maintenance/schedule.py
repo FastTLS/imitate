@@ -29,7 +29,17 @@ def decision(repository, run_id, event, now, request=api):
         # A green lightweight skip must never extend the healthy-capture clock.
         if all(names.count(name) == 1 and next(j for j in jobs if j['name'] == name)['conclusion'] == 'success'
                for name in REQUIRED):
-            return False, f'All three products were checked successfully by run {run["id"]} at {ended.isoformat()}'
+            captures = [j for j in jobs if j['name'].startswith('capture (')]
+            if any(not j.get('completed_at') for j in captures):
+                continue
+            completed = [dt.datetime.fromisoformat(j['completed_at'].replace('Z', '+00:00')) for j in captures]
+            if any(t > now for t in completed):
+                raise ValueError('Capture has a future timestamp')
+            # Re-running only adoption or artifact upload cannot make old browser
+            # observations fresh again. Use the oldest of the actual captures.
+            oldest = min(completed)
+            if now - oldest < INTERVAL:
+                return False, f'All three products were checked successfully by run {run["id"]}; oldest capture completed at {oldest.isoformat()}'
     return True, 'No complete successful three-product check in the last 18 hours; catch up now'
 
 

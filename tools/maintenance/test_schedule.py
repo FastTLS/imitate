@@ -10,7 +10,7 @@ class ScheduleTests(unittest.TestCase):
         self.now = dt.datetime(2026, 12, 17, 12, tzinfo=dt.timezone.utc)
         self.run = dict(id=1, conclusion='success', path='.github/workflows/browser-maintenance.yml',
                         head_branch='v2', updated_at='2026-12-17T08:00:00Z')
-        self.jobs = [dict(name=n, conclusion='success') for n in schedule.REQUIRED]
+        self.jobs = [dict(name=n, conclusion='success', completed_at='2026-12-17T07:55:00Z') for n in schedule.REQUIRED]
 
     def decide(self, event='schedule'):
         def request(repo, route):
@@ -43,6 +43,14 @@ class ScheduleTests(unittest.TestCase):
 
     def test_manual_is_never_throttled(self):
         self.assertTrue(self.decide('workflow_dispatch'))
+
+    def test_recent_adoption_rerun_cannot_refresh_old_or_missing_captures(self):
+        for value in ('2026-12-16T17:00:00Z', None):
+            with self.subTest(value=value):
+                before = copy.deepcopy(self.jobs)
+                next(j for j in self.jobs if j['name'].startswith('capture ('))['completed_at'] = value
+                self.assertTrue(self.decide())
+                self.jobs = before
 
     def test_future_and_api_failure_fail_visibly(self):
         self.run['updated_at'] = '2026-12-18T08:00:00Z'
