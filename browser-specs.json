@@ -10540,63 +10540,6 @@
             "id": "0x0a0a"
           },
           {
-            "id": "0x002b",
-            "versions": [
-              "0x0a0a",
-              "0x0304",
-              "0x0303"
-            ]
-          },
-          {
-            "id": "0x0005"
-          },
-          {
-            "id": "0x002d",
-            "psk_modes": "AQ=="
-          },
-          {
-            "id": "0x001b",
-            "compression_algorithms": [
-              "0x0002"
-            ]
-          },
-          {
-            "id": "0x0000"
-          },
-          {
-            "id": "0xff01"
-          },
-          {
-            "id": "0x0017"
-          },
-          {
-            "id": "0x0023"
-          },
-          {
-            "id": "0x0010",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          {
-            "id": "0x0012"
-          },
-          {
-            "id": "0x000a",
-            "groups": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d",
-              "0x0017",
-              "0x0018"
-            ]
-          },
-          {
-            "id": "0xca34",
-            "raw_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
-          },
-          {
             "id": "0x0033",
             "key_shares": [
               "0x0a0a",
@@ -10605,12 +10548,7 @@
             ]
           },
           {
-            "id": "0x000b",
-            "point_formats": "AA=="
-          },
-          {
-            "id": "0xfe0d",
-            "strategy": "grease-ech"
+            "id": "0x0000"
           },
           {
             "id": "0x000d",
@@ -10630,10 +10568,72 @@
             ]
           },
           {
+            "id": "0x000a",
+            "groups": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d",
+              "0x0017",
+              "0x0018"
+            ]
+          },
+          {
+            "id": "0x0017"
+          },
+          {
+            "id": "0x0012"
+          },
+          {
+            "id": "0x002b",
+            "versions": [
+              "0x0a0a",
+              "0x0304",
+              "0x0303"
+            ]
+          },
+          {
+            "id": "0x000b",
+            "point_formats": "AA=="
+          },
+          {
             "id": "0x44cd",
             "alpn": [
               "h2"
             ]
+          },
+          {
+            "id": "0x0005"
+          },
+          {
+            "id": "0x0023"
+          },
+          {
+            "id": "0xca34",
+            "raw_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+          },
+          {
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
+          },
+          {
+            "id": "0x002d",
+            "psk_modes": "AQ=="
+          },
+          {
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0002"
+            ]
+          },
+          {
+            "id": "0x0010",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          {
+            "id": "0xff01"
           },
           {
             "id": "0x0a0a"
@@ -10827,9 +10827,9 @@
       },
       "evidence": [
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.59-tls12-h1",
-          "captured_at": "2026-12-09T14:53:37.921Z",
-          "product_version": "159.0.8154.59",
+          "source": "testdata/chrome/windows.json#159.0.8154.108-tls12-h1",
+          "captured_at": "2026-12-16T13:29:47.707Z",
+          "product_version": "159.0.8154.108",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10837,12 +10837,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls12-h1",
-          "sample_sha256": "ff9fcd1a5a76dac5fc55beb44554da8f6a3dead31f2e6e064dca4b49ccf98515"
+          "sample_sha256": "d4d4920aac4450e8b39a4f1140dfbe1ff5b07bfd166986efe9ab19e02044e322"
         },
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.59-tls13-h1",
-          "captured_at": "2026-12-09T14:53:44.257Z",
-          "product_version": "159.0.8154.59",
+          "source": "testdata/chrome/windows.json#159.0.8154.108-tls13-h1",
+          "captured_at": "2026-12-16T13:29:53.224Z",
+          "product_version": "159.0.8154.108",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10850,12 +10850,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h1",
-          "sample_sha256": "b6d8455ab599fc48f26ca62d586df8480fb4dcf2bf20b0aba86313f5bd410628"
+          "sample_sha256": "25cb9ef7707084964a4c80b307d321be1524466e1d87ac2ca477a13399db103a"
         },
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.59-tls13-h2",
-          "captured_at": "2026-12-09T14:53:49.296Z",
-          "product_version": "159.0.8154.59",
+          "source": "testdata/chrome/windows.json#159.0.8154.108-tls13-h2",
+          "captured_at": "2026-12-16T13:29:58.446Z",
+          "product_version": "159.0.8154.108",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10863,7 +10863,7 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h2",
-          "sample_sha256": "1ccdc36ce5aa44a103fc56815bc6041a59c8a1f7f0beb80abef36387d851e9f3"
+          "sample_sha256": "794d8ebb6aba162d7d3f302b9534a7b6555580e9e836abf82543682e8cee350d"
         }
       ]
     },
@@ -10882,7 +10882,7 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-      "baseline_id": "chrome-159.0.8154.59",
+      "baseline_id": "chrome-159.0.8154.108",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold.chromium",
