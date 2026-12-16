@@ -82,6 +82,11 @@ class ConsumerUpdateTests(unittest.TestCase):
             finally:
                 os.chdir(old)
 
+    def test_formal_notice_capture_cannot_bypass_clean_source_gate(self):
+        with patch.object(update, 'git', return_value=' M go.mod'):
+            with self.assertRaisesRegex(ValueError, 'Commit dependency proposal'):
+                update.refresh_notices()
+
     def test_all_five_consumers_get_exact_catalog_assertions(self):
         state = json.loads((ROOT / 'maintenance-state.json').read_text())
         provider = (ROOT / 'provider.go').read_text()

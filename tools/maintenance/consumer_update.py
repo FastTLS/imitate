@@ -90,6 +90,11 @@ def review_notices(root, sha):
         raise ValueError('Formal SDK dependency mode required')
     deps['imitate_ref'] = sha
     path.write_text(json.dumps(deps, indent=2) + '\n')
+
+
+def refresh_notices():
+    if git('status', '--porcelain', '--untracked-files=no'):
+        raise ValueError('Commit dependency proposal before capturing formal notice inputs')
     # Generate notices using the new explicit formal graph, without stale build-info.
     import sys
     sys.path.insert(0, str(Path('scripts').resolve()))
@@ -257,6 +262,14 @@ def main(request=api):
         if git('diff', '--name-only'):
             raise ValueError('Unexpected unstaged consumer changes; never commit unrelated inputs')
         git('commit', '-m', 'build: propose verified browser catalog ' + tag)
+        if repository.endswith('fastls-ffi'):
+            # capture() deliberately rejects dirty native inputs. Commit the
+            # proposal locally first, then generate notices from that clean graph.
+            # Nothing is pushed until both commits and their checks are complete.
+            refresh_notices()
+            git('add', '--', 'python/THIRD_PARTY_LICENSES.txt')
+            if git('diff', '--cached', '--name-only'):
+                git('commit', '-m', 'build: refresh notices from the clean formal dependency graph')
         git('push', 'origin', 'HEAD:refs/heads/' + branch)
     source = git('rev-parse', 'HEAD')
     body = 'Updates the pinned verified browser catalog to ' + tag + '.\n\n'
