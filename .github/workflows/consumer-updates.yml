@@ -1,0 +1,49 @@
+name: Prepare verified browser dependency PR
+
+on:
+  workflow_call:
+    inputs:
+      updater_ref:
+        description: Full immutable SHA, identical to the caller's reusable workflow pin
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GOWORK: 'off'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          fetch-depth: 0
+          path: consumer
+      - name: Check out the same immutable updater revision as this reusable workflow
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: FastTLS/imitate
+          ref: ${{ inputs.updater_ref }}
+          path: updater
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: '1.26.10'
+      - name: Test updater failure boundaries
+        working-directory: updater
+        run: python -m unittest discover -s tools/maintenance -p 'test_consumer_update.py' -v
+      - name: Prepare or resume the upgrade PR and its exact-commit CI
+        working-directory: consumer
+        run: python ../updater/tools/maintenance/consumer_update.py

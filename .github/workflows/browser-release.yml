@@ -1,0 +1,62 @@
+name: Release verified browser catalog
+
+on:
+  workflow_run:
+    workflows: [Maintain verified browser profiles]
+    types: [completed]
+    branches: [v2]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: browser-maintenance
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      GOWORK: 'off'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: v2
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - name: Test scheduling, immutable release and upgrade rejection paths
+        run: python -m unittest discover -s tools/maintenance -p 'test_*.py' -v
+      - id: plan
+        name: Select data-only changes or resume the original immutable tag
+        run: python tools/maintenance/release_catalog.py prepare
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        if: steps.plan.outputs.changed == 'true'
+        with:
+          go-version: '1.26.10'
+      - name: Validate exact patch module
+        if: steps.plan.outputs.changed == 'true'
+        run: |
+          go mod download
+          go mod verify
+          go test ./...
+          go test -race ./...
+          go vet ./...
+      - name: Publish the original tested source and verified export
+        if: steps.plan.outputs.changed == 'true'
+        run: python tools/maintenance/release_catalog.py publish
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always() && steps.plan.outputs.changed == 'true'
+        with:
+          name: browser-module-release
+          if-no-files-found: warn
+          path: |
+            browser-release-plan.json
+            verified-release/

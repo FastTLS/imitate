@@ -44,3 +44,40 @@ python -m unittest discover -s tools/firefox -p 'test_*.py'
 python -m unittest discover -s tools/chromium -p 'test_*.py'
 python -m unittest discover -s tools/maintenance -p 'test_*.py'
 ```
+
+
+## Scheduled recovery and downstream review
+
+Maintenance now has six catch-up opportunities per day (UTC 02:17, 06:17,
+10:17, 14:17, 18:17 and 22:17). Only a completed successful run with all three
+capture jobs and adoption counts as healthy. Lightweight skips do not refresh
+that clock. After 18 hours another full check becomes due; manual runs are never
+throttled. GitHub scheduling remains best effort, so this is not an exact-time
+service guarantee. API errors fail visibly instead of claiming freshness.
+
+After successful maintenance, `browser-release.yml` compares the current catalog
+with the latest published module. Automatic patch releases require identical Go
+runtime sources and module graph (apart from provider version/data revision),
+all three exact-build adoption records, module verification, Go tests/race/vet,
+and unique complete exported Specs. Other production changes require a reviewed
+release. Tags and assets are immutable; interrupted uploads resume the same
+release by ID and verify all digests before publishing it.
+
+The five direct consumers pin `consumer-updates.yml` and its updater checkout to
+the same full commit SHA. Their scheduled checks propose a same-minor dependency
+upgrade PR, refresh exact browser assertions and reviewed source identities only
+when license bytes are unchanged, and explicitly dispatch exact-commit platform
+CI. Unrelated dependency changes, license changes, source mismatches or failed
+validation stop the proposal. At most one browser upgrade PR is open per
+consumer; a closed proposal is not silently reopened or force-updated. RPC
+integration waits for the matching Fetch and MITM upgrade branches.
+
+Consumers never auto-merge, approve, tag or publish from this workflow. Review
+and merge first, then use the existing release gates, including npm Trusted
+Publisher/OIDC. A formal imitate release or a Go catalog export does not update
+installed SDKs. Full Go catalog Bundles and per-product SDK ProfileBundles remain
+different formats.
+
+GitHub must allow Actions to create PRs at both organization and repository
+levels. The platform combines PR creation and approval in one setting; these
+workflows only use creation, never approval. No long-lived token is introduced.

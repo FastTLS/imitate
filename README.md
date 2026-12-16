@@ -87,3 +87,12 @@ go test ./...
 ## 浏览器配置更新候选
 
 [Firefox 手动更新工具](tools/firefox/README.md) 支持官方稳定版本发现、下载校验、独立采集、完整字段差异及后端回放，输出可供 Python/Node ProfileStore 导入的离线候选。工作流只有读取权限，不设置定时任务、不改活动配置、不创建 PR 或发布。历史观察与本次运行证据分别保存，已知后端限制保持明确。
+
+
+### Browser update delivery
+
+Verified source adoption is followed by a tested data-only patch module and
+scheduled upgrade PRs in the five direct consumers. Consumers require review and
+merge before package releases. See [maintenance and recovery](tools/maintenance/README.md#scheduled-recovery-and-downstream-review).
+Scheduled checks are best effort, with catch-up opportunities every four hours;
+only a complete successful three-product check suppresses repeat capture.
