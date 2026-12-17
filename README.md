@@ -9,7 +9,7 @@ FastTLS 官方独立指纹生成库。模块为 `github.com/FastTLS/imitate`，�
 ## 安装
 
 ```sh
-go get github.com/FastTLS/imitate@v0.1.3
+go get github.com/FastTLS/imitate@v0.1.4
 ```
 
 需要 Go 1.26+。本库不联网获取或运行浏览器，不发送 HTTP 请求，不替代 TLS 传输。以下片段须配合 context、profile 与 imitate 的对应导入。
