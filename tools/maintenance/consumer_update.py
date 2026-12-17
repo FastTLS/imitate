@@ -243,6 +243,10 @@ def main(request=api):
         command('go', 'get', MODULE + '@' + tag)
         command('go', 'mod', 'tidy')
         command('go', 'mod', 'download', 'all')
+        if not repository.endswith('fastls-ffi'):
+            # Services enforce tidy-clean sums; SDK formal capture deliberately
+            # retains full selected-module checksums. Respect both contracts.
+            command('go', 'mod', 'tidy')
         if graph() != before:
             raise ValueError('Unrelated module selection changed; human dependency review required')
         command('go', 'mod', 'verify')
