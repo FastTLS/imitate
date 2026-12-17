@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import urllib.parse
 
 from github_api import api, output, summary
 from release_catalog import validate_catalog
@@ -105,7 +106,22 @@ def refresh_notices():
     release_materials.materials(True, info)
 
 
-def update_files(repository, root, tag, sha):
+def matching_integration_refs(branch, tag, request=api):
+    refs = {}
+    for name, key in [('fastls-fetch', 'fetch_ref'), ('fastls-mitm', 'mitm_ref')]:
+        ref = request('FastTLS/' + name, 'branches/' + branch, missing=True)
+        if not ref:
+            # A reviewed and merged matching consumer is also a valid input.
+            ref = request('FastTLS/' + name, 'branches/main')
+        sha = ref['commit']['sha']
+        content = request('FastTLS/' + name, 'contents/go.mod?ref=' + sha)
+        if module_version(base64.b64decode(content['content']).decode()) != tag:
+            return None
+        refs[key] = sha
+    return refs
+
+
+def update_files(repository, root, tag, sha, paired_refs=None):
     provider = (root / 'provider.go').read_text(encoding='utf-8')
     catalog = json.loads((root / 'browser-specs.json').read_text(encoding='utf-8'))
     state = json.loads((root / 'maintenance-state.json').read_text(encoding='utf-8'))
@@ -167,8 +183,22 @@ ROWS
             raise ValueError('Missing unique integration dependency pin')
         path.write_text(text)
         command('gofmt', '-w', str(path))
+        if paired_refs is None or set(paired_refs) != {'fetch_ref', 'mitm_ref'}:
+            raise ValueError('RPC requires frozen matching Fetch/MITM input commits')
+        path = Path('.github/workflows/workspace-integration.yml')
+        text = path.read_text()
+        for key, variable in [('fetch_ref', 'FETCH_REF'), ('mitm_ref', 'MITM_REF')]:
+            if not re.fullmatch('[0-9a-f]{40}', paired_refs[key]):
+                raise ValueError('Integration inputs must be immutable commits')
+            text, count = re.subn(r'(?m)^(  ' + variable + r': \$\{\{ inputs\.' + key + r" \|\| ')[0-9a-f]{40}(' \}\})$",
+                                 lambda m:m[1] + paired_refs[key] + m[2], text)
+            if count != 1:
+                raise ValueError('Cannot identify unique frozen integration input: ' + variable)
+        path.write_text(text)
     receipt = dict(schema_version=1, module_version=tag, source_commit=sha, data_revision=revision,
                    products={b: {'profile_id': p['profile_id'], 'version': p['version']} for b, p in state['products'].items()})
+    if paired_refs:
+        receipt['integration_refs'] = paired_refs
     Path('browser-upgrade.json').write_text(json.dumps(receipt, indent=2) + '\n')
     return receipt
 
@@ -189,13 +219,12 @@ def validate_pr(repository, branch, sha, tag, request=api):
     inputs = {'test_tier': 'minor'} if repository.endswith('fastls-ffi') else {'validation': 'candidate'} if repository.endswith(('fastls-fetch', 'fastls-rpc', 'fastls-mitm')) else {}
     dispatch(repository, branch, sha, 'ci.yml', inputs, request)
     if repository.endswith('fastls-rpc'):
-        refs = {}
-        for name, key in [('fastls-fetch', 'fetch_ref'), ('fastls-mitm', 'mitm_ref')]:
-            ref = request('FastTLS/' + name, 'branches/' + branch, missing=True)
-            if not ref:
-                summary(f'Workspace integration pending: {name} upgrade branch is not ready. The next poll resumes validation; publication remains blocked.')
-                return
-            refs[key] = ref['commit']['sha']
+        record = request(repository, 'contents/browser-upgrade.json?ref=' + sha)
+        receipt = json.loads(base64.b64decode(record['content']))
+        refs = receipt.get('integration_refs') or matching_integration_refs(branch, tag, request)
+        if not refs:
+            summary('Workspace integration waits for matching Fetch/MITM proposals; the next poll resumes it.')
+            return
         dispatch(repository, branch, sha, 'workspace-integration.yml', refs, request)
 
 
@@ -228,6 +257,10 @@ def main(request=api):
         output(changed=False, reason='This upgrade PR was already closed; preserve the review decision')
         return
     sha = upstream(tag, request)
+    paired_refs = matching_integration_refs(branch, tag, request) if repository.endswith('fastls-rpc') else None
+    if repository.endswith('fastls-rpc') and paired_refs is None:
+        output(changed=False, reason='RPC proposal waits for matching Fetch/MITM upgrades; the next scheduled poll resumes it')
+        return
     existing = request(repository, 'branches/' + branch, missing=True)
     if existing:
         git('fetch', 'origin', 'refs/heads/' + branch)
@@ -250,7 +283,7 @@ def main(request=api):
         if graph() != before:
             raise ValueError('Unrelated module selection changed; human dependency review required')
         command('go', 'mod', 'verify')
-        receipt = update_files(repository, Path(download['Dir']), tag, sha)
+        receipt = update_files(repository, Path(download['Dir']), tag, sha, paired_refs)
         package = './internal/bridge' if repository.endswith('fastls-ffi') else './internal/fingerprint' if repository.endswith('fastls-rpc') else './internal/cli' if repository.endswith('fastls-curl') else './...'
         command('go', 'test', package, '-run', 'TestDeliveredBrowserCatalog|TestNewFirefoxSelectors', '-count=1')
         git('diff', '--check')
@@ -260,7 +293,7 @@ def main(request=api):
         git('add', '--', 'go.mod', 'go.sum', CONSUMERS[repository][1], 'browser-upgrade.json')
         extras = {'FastTLS/fastls-ffi': ['ci/dependencies.json', 'ci/reviewed-source-licenses.json', 'python/THIRD_PARTY_LICENSES.txt'],
                   'FastTLS/fastls-fetch': ['fingerprint.go'], 'FastTLS/fastls-mitm': ['fingerprint.go'],
-                  'FastTLS/fastls-rpc': ['internal/fingerprint/provider.go', 'integration/policy/policy_e2e_test.go']}
+                  'FastTLS/fastls-rpc': ['internal/fingerprint/provider.go', 'integration/policy/policy_e2e_test.go', '.github/workflows/workspace-integration.yml']}
         if extras.get(repository):
             git('add', '--', *extras[repository])
         if git('diff', '--name-only'):

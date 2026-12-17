@@ -1,4 +1,5 @@
 import json
+import base64
 import os
 from pathlib import Path
 import tempfile
@@ -23,6 +24,21 @@ class ConsumerUpdateTests(unittest.TestCase):
     def test_module_stream_does_not_drop_transitive_modules(self):
         records = list(update.json_stream('{"Path":"first"}\n {"Path":"second"}\n'))
         self.assertEqual([r['Path'] for r in records], ['first', 'second'])
+
+    def test_integration_inputs_wait_for_matching_formal_modules(self):
+        def request(repo, route, **kwargs):
+            if route.startswith('branches/'):
+                return {'commit':{'sha':SHA}}
+            version = 'v0.1.3' if repo.endswith('fastls-mitm') else 'v0.1.4'
+            return {'content':base64.b64encode(('github.com/FastTLS/imitate ' + version).encode()).decode()}
+        self.assertIsNone(update.matching_integration_refs('automation/browser-v0.1.4', 'v0.1.4', request))
+        def complete(repo, route, **kwargs):
+            if route.startswith('branches/automation/'):
+                return None
+            if route == 'branches/main':
+                return {'commit':{'sha':SHA}}
+            return {'content':base64.b64encode(b'github.com/FastTLS/imitate v0.1.4').decode()}
+        self.assertEqual(update.matching_integration_refs('automation/browser-v0.1.4', 'v0.1.4', complete), {'fetch_ref':SHA,'mitm_ref':SHA})
 
     def test_only_stable_semver(self):
         self.assertEqual(update.stable('v0.1.14'), (0, 1, 14))
@@ -105,13 +121,20 @@ class ConsumerUpdateTests(unittest.TestCase):
                     if repository.endswith('fastls-rpc'):
                         Path('integration/policy').mkdir(parents=True)
                         Path('integration/policy/policy_e2e_test.go').write_text('"github.com/FastTLS/imitate": "v0.1.3"')
+                        Path('.github/workflows').mkdir(parents=True)
+                        Path('.github/workflows/workspace-integration.yml').write_text(
+                            "  FETCH_REF: ${{ inputs.fetch_ref || '" + 'b' * 40 + "' }}\n"
+                            "  MITM_REF: ${{ inputs.mitm_ref || '" + 'c' * 40 + "' }}\n")
                     with patch.object(update, 'command', return_value=''), patch.object(update, 'review_notices'):
-                        receipt = update.update_files(repository, ROOT, tag, SHA)
+                        receipt = update.update_files(repository, ROOT, tag, SHA, {'fetch_ref':SHA,'mitm_ref':SHA} if repository.endswith('fastls-rpc') else None)
                     fixture = Path(filename).read_text()
                     for product in state['products'].values():
                         self.assertIn(product['profile_id'], fixture)
                     self.assertIn(receipt['data_revision'], fixture)
                     self.assertEqual(receipt['source_commit'], SHA)
+                    if repository.endswith('fastls-rpc'):
+                        self.assertEqual(receipt['integration_refs'], {'fetch_ref':SHA,'mitm_ref':SHA})
+                        self.assertEqual(Path('.github/workflows/workspace-integration.yml').read_text().count(SHA), 2)
                     if repository.endswith(('fastls-fetch', 'fastls-mitm', 'fastls-rpc')):
                         self.assertIn('existing defaults retained', gate.read_text())
                         self.assertIn('major <= ' + state['products']['firefox']['version'].split('.')[0], gate.read_text())
