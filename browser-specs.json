@@ -10540,15 +10540,17 @@
             "id": "0x0a0a"
           },
           {
-            "id": "0x0033",
-            "key_shares": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d"
-            ]
+            "id": "0x0012"
           },
           {
-            "id": "0x0000"
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
+          },
+          {
+            "id": "0x0005"
+          },
+          {
+            "id": "0x0017"
           },
           {
             "id": "0x000d",
@@ -10568,6 +10570,15 @@
             ]
           },
           {
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0002"
+            ]
+          },
+          {
+            "id": "0x0000"
+          },
+          {
             "id": "0x000a",
             "groups": [
               "0x0a0a",
@@ -10578,10 +10589,39 @@
             ]
           },
           {
-            "id": "0x0017"
+            "id": "0x44cd",
+            "alpn": [
+              "h2"
+            ]
           },
           {
-            "id": "0x0012"
+            "id": "0x0033",
+            "key_shares": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d"
+            ]
+          },
+          {
+            "id": "0xca34",
+            "raw_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+          },
+          {
+            "id": "0x000b",
+            "point_formats": "AA=="
+          },
+          {
+            "id": "0xff01"
+          },
+          {
+            "id": "0x0023"
+          },
+          {
+            "id": "0x0010",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           },
           {
             "id": "0x002b",
@@ -10592,48 +10632,8 @@
             ]
           },
           {
-            "id": "0x000b",
-            "point_formats": "AA=="
-          },
-          {
-            "id": "0x44cd",
-            "alpn": [
-              "h2"
-            ]
-          },
-          {
-            "id": "0x0005"
-          },
-          {
-            "id": "0x0023"
-          },
-          {
-            "id": "0xca34",
-            "raw_hex": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
-          },
-          {
-            "id": "0xfe0d",
-            "strategy": "grease-ech"
-          },
-          {
             "id": "0x002d",
             "psk_modes": "AQ=="
-          },
-          {
-            "id": "0x001b",
-            "compression_algorithms": [
-              "0x0002"
-            ]
-          },
-          {
-            "id": "0x0010",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          {
-            "id": "0xff01"
           },
           {
             "id": "0x0a0a"
@@ -10827,9 +10827,9 @@
       },
       "evidence": [
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.108-tls12-h1",
-          "captured_at": "2026-12-16T13:29:47.707Z",
-          "product_version": "159.0.8154.108",
+          "source": "testdata/chrome/windows.json#159.0.8154.113-tls12-h1",
+          "captured_at": "2026-12-18T08:16:09.003Z",
+          "product_version": "159.0.8154.113",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10837,12 +10837,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls12-h1",
-          "sample_sha256": "d4d4920aac4450e8b39a4f1140dfbe1ff5b07bfd166986efe9ab19e02044e322"
+          "sample_sha256": "8193d75b4d274e3ec4de080a7730c816f1b88e8bd437fb34839ac0ff96a1e931"
         },
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.108-tls13-h1",
-          "captured_at": "2026-12-16T13:29:53.224Z",
-          "product_version": "159.0.8154.108",
+          "source": "testdata/chrome/windows.json#159.0.8154.113-tls13-h1",
+          "captured_at": "2026-12-18T08:16:14.792Z",
+          "product_version": "159.0.8154.113",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10850,12 +10850,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h1",
-          "sample_sha256": "25cb9ef7707084964a4c80b307d321be1524466e1d87ac2ca477a13399db103a"
+          "sample_sha256": "5544dbc21499c513a7709ff7eaa3f73a5633d7b01a92197cc1d4a4f28631db06"
         },
         {
-          "source": "testdata/chrome/windows.json#159.0.8154.108-tls13-h2",
-          "captured_at": "2026-12-16T13:29:58.446Z",
-          "product_version": "159.0.8154.108",
+          "source": "testdata/chrome/windows.json#159.0.8154.113-tls13-h2",
+          "captured_at": "2026-12-18T08:16:20.327Z",
+          "product_version": "159.0.8154.113",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -10863,7 +10863,7 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h2",
-          "sample_sha256": "794d8ebb6aba162d7d3f302b9534a7b6555580e9e836abf82543682e8cee350d"
+          "sample_sha256": "d1a4952b7cca19c3de0cdc83b773edd83ee1d5363e1f2b0ca2120355f7cd474f"
         }
       ]
     },
@@ -10882,7 +10882,7 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-      "baseline_id": "chrome-159.0.8154.108",
+      "baseline_id": "chrome-159.0.8154.113",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold.chromium",
@@ -32099,68 +32099,13 @@
             "id": "0x0a0a"
           },
           {
-            "id": "0xff01"
-          },
-          {
-            "id": "0x0000"
-          },
-          {
-            "id": "0x000b",
-            "point_formats": "AA=="
-          },
-          {
-            "id": "0x0010",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          {
-            "id": "0x001b",
-            "compression_algorithms": [
-              "0x0002"
-            ]
-          },
-          {
-            "id": "0x0033",
-            "key_shares": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d"
-            ]
-          },
-          {
-            "id": "0x0023"
-          },
-          {
-            "id": "0x0012"
-          },
-          {
             "id": "0x44cd",
             "alpn": [
               "h2"
             ]
           },
           {
-            "id": "0x002b",
-            "versions": [
-              "0x0a0a",
-              "0x0304",
-              "0x0303"
-            ]
-          },
-          {
-            "id": "0x0005"
-          },
-          {
-            "id": "0x000a",
-            "groups": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d",
-              "0x0017",
-              "0x0018"
-            ]
+            "id": "0x0023"
           },
           {
             "id": "0x000d",
@@ -32180,15 +32125,70 @@
             ]
           },
           {
+            "id": "0x0000"
+          },
+          {
+            "id": "0x0012"
+          },
+          {
+            "id": "0x000a",
+            "groups": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d",
+              "0x0017",
+              "0x0018"
+            ]
+          },
+          {
+            "id": "0x002d",
+            "psk_modes": "AQ=="
+          },
+          {
+            "id": "0x002b",
+            "versions": [
+              "0x0a0a",
+              "0x0304",
+              "0x0303"
+            ]
+          },
+          {
+            "id": "0x0033",
+            "key_shares": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d"
+            ]
+          },
+          {
+            "id": "0x0005"
+          },
+          {
+            "id": "0x000b",
+            "point_formats": "AA=="
+          },
+          {
+            "id": "0xff01"
+          },
+          {
             "id": "0xfe0d",
             "strategy": "grease-ech"
+          },
+          {
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0002"
+            ]
           },
           {
             "id": "0x0017"
           },
           {
-            "id": "0x002d",
-            "psk_modes": "AQ=="
+            "id": "0x0010",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           },
           {
             "id": "0x0a0a"
@@ -32381,9 +32381,9 @@
       },
       "evidence": [
         {
-          "source": "testdata/edge/windows.json#159.0.4402.55-tls12-h1",
-          "captured_at": "2026-12-11T18:15:00.126Z",
-          "product_version": "159.0.4402.55",
+          "source": "testdata/edge/windows.json#159.0.4402.70-tls12-h1",
+          "captured_at": "2026-12-18T08:18:27.548Z",
+          "product_version": "159.0.4402.70",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32391,12 +32391,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls12-h1",
-          "sample_sha256": "f5763b18e29e8df9353c1eb761c486411cacd29d6b6f57485752b8dfa45163b0"
+          "sample_sha256": "ac4aaf740a58a6f860d572e0334daec0e9bc0252183678f28b81f32ad112f306"
         },
         {
-          "source": "testdata/edge/windows.json#159.0.4402.55-tls13-h1",
-          "captured_at": "2026-12-11T18:15:07.565Z",
-          "product_version": "159.0.4402.55",
+          "source": "testdata/edge/windows.json#159.0.4402.70-tls13-h1",
+          "captured_at": "2026-12-18T08:18:36.807Z",
+          "product_version": "159.0.4402.70",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32404,12 +32404,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h1",
-          "sample_sha256": "d3d2d0f8cc3ac61c199c5b5a57e928419137cb5141f9c34300732046f5c9a8b1"
+          "sample_sha256": "cbe69e7cbe99249cb1f163e2a293e00ea03f5dd736271dea20fb40ca1104ddf1"
         },
         {
-          "source": "testdata/edge/windows.json#159.0.4402.55-tls13-h2",
-          "captured_at": "2026-12-11T18:15:15.343Z",
-          "product_version": "159.0.4402.55",
+          "source": "testdata/edge/windows.json#159.0.4402.70-tls13-h2",
+          "captured_at": "2026-12-18T08:18:43.858Z",
+          "product_version": "159.0.4402.70",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32417,7 +32417,7 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h2",
-          "sample_sha256": "e92b388f0e84ad7f5c66d56c640be9009250f911a373e847c6254d5f1e53b32f"
+          "sample_sha256": "dc29c85f5bb5135de33bcab5d5f088875d8cf0353f45c8b6e18be5ea7aff8731"
         }
       ]
     },
@@ -32436,7 +32436,7 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
-      "baseline_id": "edge-159.0.4402.55",
+      "baseline_id": "edge-159.0.4402.70",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold.chromium",
