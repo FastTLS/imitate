@@ -32099,13 +32099,49 @@
             "id": "0x0a0a"
           },
           {
+            "id": "0x0023"
+          },
+          {
+            "id": "0x000a",
+            "groups": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d",
+              "0x0017",
+              "0x0018"
+            ]
+          },
+          {
+            "id": "0x0033",
+            "key_shares": [
+              "0x0a0a",
+              "0x11ec",
+              "0x001d"
+            ]
+          },
+          {
+            "id": "0x0012"
+          },
+          {
+            "id": "0x002d",
+            "psk_modes": "AQ=="
+          },
+          {
+            "id": "0x0010",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          {
             "id": "0x44cd",
             "alpn": [
               "h2"
             ]
           },
           {
-            "id": "0x0023"
+            "id": "0xfe0d",
+            "strategy": "grease-ech"
           },
           {
             "id": "0x000d",
@@ -32125,24 +32161,16 @@
             ]
           },
           {
-            "id": "0x0000"
+            "id": "0xff01"
           },
           {
-            "id": "0x0012"
-          },
-          {
-            "id": "0x000a",
-            "groups": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d",
-              "0x0017",
-              "0x0018"
+            "id": "0x001b",
+            "compression_algorithms": [
+              "0x0002"
             ]
           },
           {
-            "id": "0x002d",
-            "psk_modes": "AQ=="
+            "id": "0x0005"
           },
           {
             "id": "0x002b",
@@ -32153,42 +32181,14 @@
             ]
           },
           {
-            "id": "0x0033",
-            "key_shares": [
-              "0x0a0a",
-              "0x11ec",
-              "0x001d"
-            ]
-          },
-          {
-            "id": "0x0005"
+            "id": "0x0017"
           },
           {
             "id": "0x000b",
             "point_formats": "AA=="
           },
           {
-            "id": "0xff01"
-          },
-          {
-            "id": "0xfe0d",
-            "strategy": "grease-ech"
-          },
-          {
-            "id": "0x001b",
-            "compression_algorithms": [
-              "0x0002"
-            ]
-          },
-          {
-            "id": "0x0017"
-          },
-          {
-            "id": "0x0010",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
+            "id": "0x0000"
           },
           {
             "id": "0x0a0a"
@@ -32381,9 +32381,9 @@
       },
       "evidence": [
         {
-          "source": "testdata/edge/windows.json#159.0.4402.70-tls12-h1",
-          "captured_at": "2026-12-18T08:18:27.548Z",
-          "product_version": "159.0.4402.70",
+          "source": "testdata/edge/windows.json#159.0.4402.72-tls12-h1",
+          "captured_at": "2026-12-19T07:57:38.817Z",
+          "product_version": "159.0.4402.72",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32391,12 +32391,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls12-h1",
-          "sample_sha256": "ac4aaf740a58a6f860d572e0334daec0e9bc0252183678f28b81f32ad112f306"
+          "sample_sha256": "fc766ba3bc91517805dfb47c35099b0c37dd5b16a46bc9d8dc0e2c2080edc566"
         },
         {
-          "source": "testdata/edge/windows.json#159.0.4402.70-tls13-h1",
-          "captured_at": "2026-12-18T08:18:36.807Z",
-          "product_version": "159.0.4402.70",
+          "source": "testdata/edge/windows.json#159.0.4402.72-tls13-h1",
+          "captured_at": "2026-12-19T07:57:44.621Z",
+          "product_version": "159.0.4402.72",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32404,12 +32404,12 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h1",
-          "sample_sha256": "cbe69e7cbe99249cb1f163e2a293e00ea03f5dd736271dea20fb40ca1104ddf1"
+          "sample_sha256": "d0d5fbdc4ea69218843b1317ad863786a044f65d7dffcd4fdf5f562353b88be9"
         },
         {
-          "source": "testdata/edge/windows.json#159.0.4402.70-tls13-h2",
-          "captured_at": "2026-12-18T08:18:43.858Z",
-          "product_version": "159.0.4402.70",
+          "source": "testdata/edge/windows.json#159.0.4402.72-tls13-h2",
+          "captured_at": "2026-12-19T07:57:49.512Z",
+          "product_version": "159.0.4402.72",
           "platform": "windows",
           "verified_fields": [
             "tls.static_client_hello.cold.chromium",
@@ -32417,7 +32417,7 @@
             "http2.initial_frames.cold"
           ],
           "transport": "tls13-h2",
-          "sample_sha256": "dc29c85f5bb5135de33bcab5d5f088875d8cf0353f45c8b6e18be5ea7aff8731"
+          "sample_sha256": "3406c7dfbfda0c40b10df306efac17c49c99677791df6ce72f912b10f6df1021"
         }
       ]
     },
@@ -32436,7 +32436,7 @@
       "platform": "windows",
       "device": "desktop",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
-      "baseline_id": "edge-159.0.4402.70",
+      "baseline_id": "edge-159.0.4402.72",
       "method": "compatible",
       "verified_fields": [
         "tls.static_client_hello.cold.chromium",
