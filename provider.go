@@ -13,7 +13,7 @@ import (
 
 const ChromiumVersionMin = 100
 const ChromiumVersionMax = 160
-const Version = "0.1.6"
+const Version = "0.1.7"
 const DataRevision = "browser-954e572f54c849f7"
 
 type Provider struct{}
